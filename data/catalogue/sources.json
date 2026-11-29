@@ -3161,5 +3161,399 @@
    ],
    "note": ""
   }
+ },
+ "cassissier-andega": {
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.truffaut.com/cassissier-andega-pot-5l-523571.html",
+    "https://www.truffaut.com/cassissier-andega-ab-pot-1-5l-791578.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "fin avril",
+   "src": [
+    "https://www.truffaut.com/cassissier-andega-ab-pot-1-5l-791578.html"
+   ],
+   "note": ""
+  },
+  "florDoy": {
+   "v": "fin avril",
+   "src": [
+    "https://www.truffaut.com/cassissier-andega-ab-pot-1-5l-791578.html"
+   ],
+   "note": "Date utilisée pour le risque de gel des fleurs."
+  },
+  "recolte": {
+   "v": "première quinzaine de juillet",
+   "src": [
+    "https://www.truffaut.com/cassissier-andega-1-4-tige-1051888.html",
+    "https://aude.chambre-agriculture.fr/fileadmin/user_upload/National/FAL_commun/publications/Occitanie/ITK-CassisMontagneLR-2012.pdf"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "octobre à mars",
+   "src": [
+    "https://www.truffaut.com/cassissier-andega-ab-pot-1-5l-791578.html"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "−20 °C",
+   "src": [
+    "https://www.mr-bricolage.fr/cassissier-andega-bio-ribes-nigrum.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "1,5 à 2 m",
+   "src": [
+    "https://www.mr-bricolage.fr/cassissier-andega-bio-ribes-nigrum.html",
+    "https://www.truffaut.com/cassissier-andega-70-80-cm-pot-1-5l-16780.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "ordinaire, plutôt frais, riche en humus",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cassissier-cassis.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosage copieux",
+   "src": [
+    "https://www.truffaut.com/plant-de-cassissier-andega-pot-1-3-l.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "résiste à l'oïdium",
+   "src": [
+    "https://www.truffaut.com/cassissier-andega-ab-pot-1-5l-791578.html"
+   ],
+   "note": ""
+  }
+ },
+ "cognassier-champion": {
+  "flor": {
+   "v": "tardive, vers la mi-mai",
+   "src": [
+    "https://www.truffaut.com/cognassier-champion-gobelet-3-ans-age-6532.html"
+   ],
+   "note": ""
+  },
+  "florDoy": {
+   "v": "mi-mai",
+   "src": [
+    "https://www.truffaut.com/cognassier-champion-gobelet-3-ans-age-6532.html"
+   ],
+   "note": "Date utilisée pour le risque de gel des fleurs."
+  },
+  "taille": {
+   "v": "6 m",
+   "src": [
+    "https://www.truffaut.com/cognassier-champion-gobelet-3-ans-age-6532.html"
+   ],
+   "note": ""
+  },
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.truffaut.com/cognassier-demi-tige-4-5-ans-170-180-cm-53339.html",
+    "https://www.gralon.net/articles/maison-et-jardin/jardin/article-le-cognassier---un-arbre-fruitier-facile-a-vivre-5296.htm"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "octobre-novembre",
+   "src": [
+    "https://www.truffaut.com/cognassier-monstrueux-vranja-gobelet-3-ans-age-ctr-12-litres-6393.html",
+    "https://www.jardiner-malin.fr/boutique/cognassier-portugal-cydonia-oblonga"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "bien en dessous de −15 °C ; −20 °C",
+   "src": [
+    "https://www.truffaut.com/cognassier-plantation-entretien.html",
+    "https://www.jardiner-malin.fr/boutique/cognassier-geant-de-vranja-cydonia-oblonga"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "sol neutre ou légèrement acide",
+   "src": [
+    "https://www.gralon.net/articles/maison-et-jardin/jardin/article-le-cognassier---un-arbre-fruitier-facile-a-vivre-5296.htm"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "frais, argileux ou limoneux",
+   "src": [
+    "https://www.jardiner-malin.fr/boutique/cognassier-portugal-cydonia-oblonga",
+    "https://www.truffaut.com/cognassier-plantation-entretien.html"
+   ],
+   "note": ""
+  }
+ },
+ "nectarinier-morton": {
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.truffaut.com/brugnon-morton-demi-tige-4-5-ans-170-180-cm-37572.html",
+    "https://www.rhs.org.uk/plants/519215/prunus-persica-var-nectarina-morton-(f)/details"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "tardive, en avril",
+   "src": [
+    "https://www.truffaut.com/brugnon-morton-demi-tige-4-5-ans-170-180-cm-37572.html",
+    "https://www.auchan.fr/nectarine-morton/pr-C362319"
+   ],
+   "note": ""
+  },
+  "florDoy": {
+   "v": "avril",
+   "src": [
+    "https://www.truffaut.com/brugnon-morton-demi-tige-4-5-ans-170-180-cm-37572.html"
+   ],
+   "note": "Date utilisée pour le risque de gel des fleurs."
+  },
+  "recolte": {
+   "v": "fin juillet à mi-août",
+   "src": [
+    "https://www.truffaut.com/brugnon-morton-demi-tige-4-5-ans-170-180-cm-37572.html",
+    "https://www.rhs.org.uk/plants/519215/prunus-persica-var-nectarina-morton-(f)/details"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "2,5 à 4 m",
+   "src": [
+    "https://www.rhs.org.uk/plants/519215/prunus-persica-var-nectarina-morton-(f)/details"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "peu sensible à la cloque",
+   "src": [
+    "https://www.truffaut.com/brugnon-morton-demi-tige-4-5-ans-170-180-cm-37572.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, riche et profond ; ne supporte pas l'excès d'eau",
+   "src": [
+    "https://www.promessedefleurs.ie/fruit-trees/fruit-trees-by-variety/peach-and-nectarine-trees/prunus-persica-morton-nectarine-tree.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "craint le calcaire actif (comme le pêcher)",
+   "src": [
+    "https://www.memoireonline.com/04/16/9474/m_Production-vegetale-pecher4.html",
+    "https://arbrefruitiers.com/products/frs2024120010002dc0009a50004231343"
+   ],
+   "note": "Le nectarinier est un pêcher à peau lisse : mêmes porte-greffes."
+  }
+ },
+ "murier-loch-ness": {
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.hornbach.ch/fr/p/mure-nessy-loch-ness-90-120-cm/5045469/"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "mai-juin",
+   "src": [
+    "https://www.hornbach.ch/fr/p/mure-nessy-loch-ness-90-120-cm/5045469/"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "fin juillet à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/actu/sirop-mures-sauvages.html",
+    "https://www.hornbach.ch/fr/p/mure-nessy-loch-ness-90-120-cm/5045469/"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "tiges de 2 à 2,5 m",
+   "src": [
+    "https://www.rhs.org.uk/plants/75680/blackberry-loch-ness-agm/details",
+    "https://www.pepiniere.ca/en/products/rubus-fruticosus-loch-ness"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "−15 °C (mûres sans épines)",
+   "src": [
+    "https://www.mr-bricolage.fr/mure-thornfree-rubus-fruticosus.html"
+   ],
+   "note": "Valeur prudente ; la variété ‘Chester’ tient −25 °C."
+  },
+  "sol": {
+   "v": "craint l'humidité stagnante",
+   "src": [
+    "https://www.truffaut.com/mure-dirksen-ab-pot-1-5l-827048.html"
+   ],
+   "note": ""
+  }
+ },
+ "noyer-franquette": {
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.truffaut.com/noyer-greffe-demi-tige-8-10-cm-2-ans-age-ctr-15-litres-37640.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "octobre",
+   "src": [
+    "https://www.truffaut.com/noyer-greffe-demi-tige-8-10-cm-2-ans-age-ctr-15-litres-37640.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "septembre à novembre",
+   "src": [
+    "https://www.truffaut.com/noyer-greffe-demi-tige-8-10-cm-2-ans-age-ctr-15-litres-37640.html"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "≈ −25 °C",
+   "src": [
+    "https://jardiner-malin.fr/fiche/noyer.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "15 à 25 m",
+   "src": [
+    "https://jardiner-malin.fr/fiche/noyer.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "profond, ordinaire, bien drainé",
+   "src": [
+    "https://jardiner-malin.fr/fiche/noyer.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "éviter les « trous à gelées »",
+   "src": [
+    "https://agriculture.gouv.fr/telecharger/82273"
+   ],
+   "note": ""
+  }
+ },
+ "oranger-navelina": {
+  "rust": {
+   "v": "−5 à −7 °C en pleine terre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/oranger-agrumes-arbre.html",
+    "https://www.jardiner-malin.fr/fiche/resistance-au-gel-des-agrumes-en-hiver.html"
+   ],
+   "note": "Valeur prudente : −5 °C."
+  },
+  "flor": {
+   "v": "avril à juillet",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/oranger-agrumes-arbre.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "dès novembre (‘Navelina’)",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/oranger-agrumes-arbre.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "4 m",
+   "src": [
+    "https://www.rhs.org.uk/plants/320476/x/details"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "bien drainé, sableux et riche",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/oranger-agrumes-arbre.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "très sensible au gel humide",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/resistance-au-gel-des-agrumes-en-hiver.html"
+   ],
+   "note": ""
+  }
+ },
+ "clementinier": {
+  "rust": {
+   "v": "−5 °C",
+   "src": [
+    "https://www.truffaut.com/clementinier-5l.html",
+    "https://www.ferrierefleurs.com/clementinier-citrus-x-clementina/"
+   ],
+   "note": ""
+  },
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.truffaut.com/clementinier-5l.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "mars à mai",
+   "src": [
+    "https://www.ferrierefleurs.com/clementinier-citrus-x-clementina/"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "novembre à janvier",
+   "src": [
+    "https://gambin.co/blog/clementinier-fecondation-des-fleurs/",
+    "https://www.truffaut.com/clementinier-5l.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "3 à 5 m",
+   "src": [
+    "https://www.ferrierefleurs.com/clementinier-citrus-x-clementina/"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "riche, léger, acide à neutre, bien drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/mandarinier.html"
+   ],
+   "note": "Conseils donnés pour le mandarinier, proche parent."
+  },
+  "sensible": {
+   "v": "gelées prolongées : feuillage et fructification compromis",
+   "src": [
+    "https://www.ferrierefleurs.com/clementinier-citrus-x-clementina/"
+   ],
+   "note": ""
+  }
  }
 }
