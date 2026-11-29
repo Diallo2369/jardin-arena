@@ -18,9 +18,14 @@ const urls = [];
 })(DIST);
 urls.sort();
 const today = new Date().toISOString().slice(0, 10);
-fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE_URL}${BASE}${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+// Google accepte 50 000 adresses par fichier : plan du site découpé, sitemap.xml devient l'index
+const loc = u => `<url><loc>${SITE_URL}${BASE}${u}</loc><lastmod>${today}</lastmod></url>`;
+const PART = 40000, parts = [];
+for (let k = 0; k < urls.length; k += PART) parts.push(urls.slice(k, k + PART));
+parts.forEach((L, k) => fs.writeFileSync(path.join(DIST, `sitemap-${k + 1}.xml`), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${L.map(loc).join("\n")}\n</urlset>\n`));
+fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${parts.map((_, k) => `<sitemap><loc>${SITE_URL}${BASE}/sitemap-${k + 1}.xml</loc><lastmod>${today}</lastmod></sitemap>`).join("\n")}\n</sitemapindex>\n`);
 fs.writeFileSync(path.join(DIST, "robots.txt"), NOINDEX ? "User-agent: *\nDisallow: /\n" : `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}${BASE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(DIST, ".nojekyll"), "");
 const host = new URL(SITE_URL).hostname;
 if (!host.endsWith("github.io")) fs.writeFileSync(path.join(DIST, "CNAME"), host + "\n");
-console.log(`Plan du site : ${urls.length} adresses · robots : ${NOINDEX ? "fermé (NOINDEX=1)" : "ouvert"} · adresse : ${SITE_URL}${BASE}/`);
+console.log(`Plan du site : ${urls.length} adresses en ${parts.length} fichier(s) · robots : ${NOINDEX ? "fermé (NOINDEX=1)" : "ouvert"} · adresse : ${SITE_URL}${BASE}/`);
