@@ -28,8 +28,8 @@ npm run build    # contrôle + construction dans dist/
 
 | Variable | Défaut | Rôle |
 | --- | --- | --- |
-| `SITE_URL` | `https://diallo2369.github.io` | Adresse publique |
-| `BASE_PATH` | `/jardin-arena` tant que `SITE_URL` n'est pas défini, vide ensuite | Sous-dossier de l'aperçu |
+| `SITE_URL` | `https://jardinarena.fr` | Adresse publique |
+| `BASE_PATH` | vide | Sous-dossier (seulement pour un aperçu sans domaine) |
 | `NOINDEX` | `1` | Site fermé à Google ; `0` pour ouvrir |
 | `CF_BEACON` | vide | Jeton Cloudflare Web Analytics (sans cookie) |
 

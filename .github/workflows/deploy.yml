@@ -22,10 +22,9 @@ jobs:
     timeout-minutes: 120
     env:
       NODE_OPTIONS: --max-old-space-size=8192
-      # Aperçu sans domaine : https://diallo2369.github.io/jardin-arena/
-      # Avec le domaine : variable SITE_URL=https://<domaine> (le sous-dossier disparaît alors)
-      SITE_URL: ${{ vars.SITE_URL || 'https://diallo2369.github.io' }}
-      BASE_PATH: ${{ (vars.SITE_URL && vars.BASE_PATH) || (!vars.SITE_URL && '/jardin-arena') || '' }}
+      # Adresse publique : https://jardinarena.fr (domaine relié dans Settings > Pages)
+      SITE_URL: ${{ vars.SITE_URL || 'https://jardinarena.fr' }}
+      BASE_PATH: ${{ vars.BASE_PATH || '' }}
       NOINDEX: ${{ vars.NOINDEX || '1' }}
       CF_BEACON: ${{ vars.CF_BEACON || '' }}
     steps:
