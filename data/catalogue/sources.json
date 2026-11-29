@@ -2337,5 +2337,232 @@
    ],
    "note": "Référentiel régional pédologique de Midi-Pyrénées (INRAE, 1/250 000) ; boulbènes = sols acides, limoneux et battants des terrasses alluviales."
   }
+ },
+ "kumquat": {
+  "rust": {
+   "v": "-8 °C (feuillage), l'arbre repart jusqu'à -10 °C",
+   "src": [
+    "https://www.truffaut.com/kumquat-a-fruits-ovales-fortunella-margarita-pot-de-4l-5l-1-4-de-tige.html",
+    "https://www.jardiner-malin.fr/fiche/kumquat.html",
+    "https://www.truffaut.com/kumquat-d15-mnt-pp-1055609-1055609.html"
+   ],
+   "note": "Valeur prudente : feuillage abîmé dès -8 °C."
+  },
+  "fruitGel": {
+   "v": "-4 °C",
+   "src": [
+    "https://www.promessedefleurs.ie/gardening-tips/familysheet/kumquat-planting-cultivation-and-harvest/",
+    "https://www.truffaut.com/kumquat-d15-mnt-pp-1055609-1055609.html"
+   ],
+   "note": ""
+  },
+  "pollin": {
+   "v": "autofertile",
+   "src": [
+    "https://www.truffaut.com/kumquat-d15-mnt-pp-1055609-1055609.html",
+    "https://www.truffaut.com/kumquat-1-4-tige-pot-4-5l-1101241.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "novembre à février",
+   "src": [
+    "https://www.truffaut.com/kumquat-1-4-tige-pot-4-5l-1101241.html",
+    "https://www.jardiner-malin.fr/fiche/fortunella-margarita.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "été (mai à juillet)",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/agrume-varietes.html",
+    "https://www.promessedefleurs.ie/gardening-tips/advicesheet/growing-kumquat/"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "2,5 à 3 m",
+   "src": [
+    "https://www.truffaut.com/kumquat-a-fruits-ovales-fortunella-margarita-pot-de-4l-5l-1-4-de-tige.html",
+    "https://www.truffaut.com/kumquat-d15-mnt-pp-1055609-1055609.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "sol non calcaire",
+   "src": [
+    "https://www.promessedefleurs.ie/gardening-tips/familysheet/kumquat-planting-cultivation-and-harvest/"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, humifère, bien drainé",
+   "src": [
+    "https://www.truffaut.com/kumquat-plantation-entretien-recolte.html",
+    "https://www.futura-sciences.com/planete/definitions/botanique-kumquat-7679/"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, à l'abri des vents froids",
+   "src": [
+    "https://www.futura-sciences.com/planete/definitions/botanique-kumquat-7679/"
+   ],
+   "note": ""
+  },
+  "sol_agrumes": {
+   "v": "sol bien drainé, emplacement abrité des vents froids",
+   "src": [
+    "https://pepinieredubosc.fr/arbres-fruitiers/agrumes-rustiques/"
+   ],
+   "note": "La rusticité dépend aussi du drainage et de l'humidité d'hiver."
+  }
+ },
+ "yuzu": {
+  "rust": {
+   "v": "-12 °C (jusqu'à -15 °C selon certaines sources)",
+   "src": [
+    "https://www.jardiner-malin.fr/boutique/citronnier-du-japon-yuzu-citrus-junos",
+    "https://www.jardiner-malin.fr/fiche/agrume-fiche/yuzu-arbre.html"
+   ],
+   "note": "Valeur prudente retenue."
+  },
+  "recolte": {
+   "v": "septembre à novembre",
+   "src": [
+    "https://www.truffaut.com/citronnier-yuzu-en-pot-de-5-litres.html",
+    "https://www.jardiner-malin.fr/boutique/citronnier-du-japon-yuzu-citrus-junos"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "mars-avril",
+   "src": [
+    "https://www.jardiner-malin.fr/boutique/citronnier-du-japon-yuzu-citrus-junos"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "3,5 à 4 m",
+   "src": [
+    "https://www.truffaut.com/citronnier-yuzu-en-pot-de-5-litres.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "sol neutre à acide",
+   "src": [
+    "https://www.greenweez.com/produit/citronnier-yuzu-en-pot-de-5-litres/1ROUE13AN",
+    "https://www.jardiner-malin.fr/fiche/yuzu-arbre.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, drainé, faible rétention d'eau",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/agrume-fiche/yuzu-arbre.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, à l'abri du vent",
+   "src": [
+    "https://www.truffaut.com/yuzu-plantation-entretien.html"
+   ],
+   "note": ""
+  },
+  "sol_agrumes": {
+   "v": "sol bien drainé, emplacement abrité des vents froids",
+   "src": [
+    "https://pepinieredubosc.fr/arbres-fruitiers/agrumes-rustiques/"
+   ],
+   "note": "La rusticité dépend aussi du drainage et de l'humidité d'hiver."
+  }
+ },
+ "mandarinier-satsuma": {
+  "rust": {
+   "v": "-8 à -10 °C ; perd ses feuilles vers -7 °C",
+   "src": [
+    "https://promessedefleurs.ie/fruit-trees/citrus-trees/mandarin-trees/satsuma-mandarin-tree-citrus-unshiu.html",
+    "https://www.promessedefleurs.ie/gardening-tips/advicesheet/our-list-of-the-tastiest-citrus-trees",
+    "https://www.jardiner-malin.fr/fiche/mandarinier-satsuma.html"
+   ],
+   "note": "Valeur prudente : -8 °C."
+  },
+  "recolte": {
+   "v": "octobre à décembre",
+   "src": [
+    "https://www.promessedefleurs.ie/gardening-tips/advicesheet/6-cold-hardy-citrus-trees/",
+    "https://ask.ifas.ufl.edu/publication/CH116"
+   ],
+   "note": "Fruits mangeables encore un peu verts."
+  },
+  "taille": {
+   "v": "petit arbre au port bas",
+   "src": [
+    "https://site.extension.uga.edu/worthag/files/2019/05/The-Satsuma-Mandarin-UFext-1.pdf"
+   ],
+   "note": ""
+  },
+  "sol_agrumes": {
+   "v": "sol bien drainé, emplacement abrité des vents froids",
+   "src": [
+    "https://pepinieredubosc.fr/arbres-fruitiers/agrumes-rustiques/"
+   ],
+   "note": "La rusticité dépend aussi du drainage et de l'humidité d'hiver."
+  }
+ },
+ "citronnier-meyer": {
+  "rust": {
+   "v": "-8 °C (-5 à -12 °C selon les sources)",
+   "src": [
+    "https://pepinieredubosc.fr/nos-arbres-fruitiers/citronnier-meyer/",
+    "https://www.jardiner-malin.fr/fiche/hivernage-citronnier.html",
+    "https://www.truffaut.com/citronnier-meyer-5l.html"
+   ],
+   "note": "Pépinière du Bosc : -9 à -12 °C ; valeur prudente retenue."
+  },
+  "fruitGel": {
+   "v": "-5 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/hivernage-citronnier.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "mars à mai, puis août à octobre",
+   "src": [
+    "https://www.greenweez.com/produit/citronnier-meyer-en-pot-de-5-litres/1ROUE137R"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "novembre à janvier, parfois au-delà",
+   "src": [
+    "https://www.truffaut.com/citronnier-meyer-5l.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "2 à 3 m",
+   "src": [
+    "https://www.truffaut.com/citronnier-meyer-5l.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "plein soleil",
+   "src": [
+    "https://www.truffaut.com/citronnier-meyer-citrus-meyeri-agrume-mediterraneen-arbre-fruitier-120-130-cm-24-cm.html"
+   ],
+   "note": ""
+  },
+  "sol_agrumes": {
+   "v": "sol bien drainé, emplacement abrité des vents froids",
+   "src": [
+    "https://pepinieredubosc.fr/arbres-fruitiers/agrumes-rustiques/"
+   ],
+   "note": "La rusticité dépend aussi du drainage et de l'humidité d'hiver."
+  }
  }
 }

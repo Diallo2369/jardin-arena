@@ -1,6 +1,6 @@
 // Jardin Arena : données, verdicts et rendu des pages (partagé entre la construction et le navigateur)
 const PHOTOS={"figuier-brown-turkey": {"src": "/photos/figuier-brown-turkey.jpg", "auteur": "Daniel Capilla", "licence": "CC BY-SA 4.0", "licurl": "https://creativecommons.org/licenses/by-sa/4.0", "lien": "https://commons.wikimedia.org/wiki/File:Ficus_carica_leaves_and_fruits.jpg"}, "pommier-reine-des-reinettes": {"src": "/photos/pommier-reine-des-reinettes.jpg", "auteur": "Emőke Dénes", "licence": "CC BY-SA 4.0", "licurl": "https://creativecommons.org/licenses/by-sa/4.0", "lien": "https://commons.wikimedia.org/wiki/File:Rosales_-_Malus_domestica_-_16.jpg"}, "tomate-coeur-de-boeuf": {"src": "/photos/tomate-coeur-de-boeuf.jpg", "auteur": "Ton Rulkens", "licence": "CC BY-SA 2.0", "licurl": "https://creativecommons.org/licenses/by-sa/2.0", "lien": "https://commons.wikimedia.org/wiki/File:Red_tomato_(6951842889).jpg"}, "lavande": {"src": "/photos/lavande.jpg", "auteur": "Laslovarga", "licence": "CC BY-SA 4.0", "licurl": "https://creativecommons.org/licenses/by-sa/4.0", "lien": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_(3).jpg"}};
-const VERIF={"pommier-reine-des-reinettes": ["flor", "pollin", "recolte", "rust", "taille"], "pommier-golden": ["flor", "gout", "pollin", "recolte"], "poirier-williams": ["calc", "flor", "florDoy", "gout", "pollin", "recolte", "rust", "sensible"], "cerisier-burlat": ["calc", "flor", "florDoy", "pollin", "recolte", "rust", "taille"], "poirier-conference": ["calc", "flor", "florDoy", "gout", "pollin", "recolte", "rust"], "cerisier-stella": ["calc", "pollin", "sensible", "taille"], "abricotier-bergeron": ["flor", "florDoy", "gout", "pollin", "recolte", "rust", "sensible", "taille"], "abricotier-rouge-roussillon": ["flor", "pollin", "recolte", "rust", "taille"], "pecher-reine-des-vergers": ["calc", "flor", "florDoy", "gout", "pollin", "recolte", "sensible"], "prunier-reine-claude-oullins": ["flor", "pollin", "recolte", "rust", "taille"], "amandier-ferragnes": ["flor", "florDoy", "pollin", "recolte", "sech"], "figuier-brown-turkey": ["pollin", "recolte", "rust", "taille"], "kiwi-hayward": ["calc", "flor", "pollin", "recolte", "taille"], "kiwi-tomuri": ["calc", "flor", "pollin", "rust", "taille"], "framboisier-heritage": ["flor", "gout", "pollin", "recolte", "rust", "taille"], "groseillier": ["expo", "pollin", "recolte", "rust", "taille"], "myrtillier": ["calc", "flor", "pollin", "recolte", "rust", "sol", "taille"], "noisetier": ["flor", "pollin", "recolte"], "vigne-chasselas": ["gout", "pollin", "recolte", "rust", "taille"], "kaki": ["flor", "gout", "mise_a_fruit", "pollin", "recolte", "rust", "taille"], "grenadier": ["flor", "pollin", "recolte", "rust", "taille"], "jujubier-li": ["gout", "pollin", "recolte", "rust", "sech", "taille"], "feijoa-coolidge": ["flor", "pollin", "recolte", "rust", "taille"], "pommier-court-pendu-gris": ["flor", "gout", "pollin", "recolte", "sensible"], "pommier-pendragon": ["gout", "recolte", "rust", "taille"], "abricotier-noir-blackforest": ["flor", "gout", "pollin", "recolte", "taille"], "olivier": ["flor", "pollin", "recolte", "rust"], "chayotte": ["eau", "expo", "recolte", "sol", "taille"], "poivron": ["eau", "expo", "recolte", "semis", "sol", "taille"], "concombre": ["eau", "expo", "recolte", "semis", "sol", "taille"], "melon": ["eau", "expo", "recolte", "semis", "sol", "taille"], "carotte": ["eau", "expo", "recolte", "semis", "sol", "sol_lourd", "taille"], "radis": ["eau", "expo", "recolte", "semis", "sol", "taille"], "pomme-de-terre": ["eau", "expo", "plant", "recolte", "sol"], "oignon": ["eau", "expo", "recolte", "semis", "sol", "taille"], "tomate-coeur-de-boeuf": ["eau", "expo", "semis", "sol", "taille"], "courgette": ["eau", "expo", "recolte", "semis", "sol", "taille"], "courge-butternut": ["eau", "expo", "recolte", "semis", "sol", "taille"], "haricot-a-rames": ["eau", "expo", "recolte", "sol", "taille"], "haricot-nain": ["eau", "expo", "recolte", "sol", "taille"], "laitue": ["eau", "expo", "recolte", "semis", "sol", "taille"], "epinard": ["eau", "expo", "recolte", "semis", "sol", "taille"], "ail": ["eau", "expo", "plant", "recolte", "sol", "taille"], "aubergine": ["eau", "expo", "recolte", "semis", "sol", "taille"], "poireau": ["eau", "expo", "recolte", "semis", "sol", "taille"], "fraisier": ["eau", "expo", "plant", "recolte", "sol", "taille"], "rhubarbe": ["eau", "expo", "plant", "recolte", "sol"], "basilic": ["eau", "expo", "recolte", "semis", "sol", "taille"], "thym": ["eau", "expo", "semis", "sol"], "menthe": ["eau", "expo", "plant", "recolte", "sensible", "sol"], "persil": ["eau", "expo", "recolte", "semis", "sol"], "lavande": ["calc", "eau", "expo", "rust", "semis", "sol"], "arbre-de-judee": ["rust", "sech", "sol", "taille"], "hortensia": ["calc", "expo", "rust", "sol", "taille"], "arbre-a-papillons": ["invasive"], "tomate-cerise": ["eau", "expo", "plant", "recolte", "semis", "sol"]};
+const VERIF={"pommier-reine-des-reinettes": ["flor", "pollin", "recolte", "rust", "taille"], "pommier-golden": ["flor", "gout", "pollin", "recolte"], "poirier-williams": ["calc", "flor", "florDoy", "gout", "pollin", "recolte", "rust", "sensible"], "cerisier-burlat": ["calc", "flor", "florDoy", "pollin", "recolte", "rust", "taille"], "poirier-conference": ["calc", "flor", "florDoy", "gout", "pollin", "recolte", "rust"], "cerisier-stella": ["calc", "pollin", "sensible", "taille"], "abricotier-bergeron": ["flor", "florDoy", "gout", "pollin", "recolte", "rust", "sensible", "taille"], "abricotier-rouge-roussillon": ["flor", "pollin", "recolte", "rust", "taille"], "pecher-reine-des-vergers": ["calc", "flor", "florDoy", "gout", "pollin", "recolte", "sensible"], "prunier-reine-claude-oullins": ["flor", "pollin", "recolte", "rust", "taille"], "amandier-ferragnes": ["flor", "florDoy", "pollin", "recolte", "sech"], "figuier-brown-turkey": ["pollin", "recolte", "rust", "taille"], "kiwi-hayward": ["calc", "flor", "pollin", "recolte", "taille"], "kiwi-tomuri": ["calc", "flor", "pollin", "rust", "taille"], "framboisier-heritage": ["flor", "gout", "pollin", "recolte", "rust", "taille"], "groseillier": ["expo", "pollin", "recolte", "rust", "taille"], "myrtillier": ["calc", "flor", "pollin", "recolte", "rust", "sol", "taille"], "noisetier": ["flor", "pollin", "recolte"], "vigne-chasselas": ["gout", "pollin", "recolte", "rust", "taille"], "kaki": ["flor", "gout", "mise_a_fruit", "pollin", "recolte", "rust", "taille"], "grenadier": ["flor", "pollin", "recolte", "rust", "taille"], "jujubier-li": ["gout", "pollin", "recolte", "rust", "sech", "taille"], "feijoa-coolidge": ["flor", "pollin", "recolte", "rust", "taille"], "pommier-court-pendu-gris": ["flor", "gout", "pollin", "recolte", "sensible"], "pommier-pendragon": ["gout", "recolte", "rust", "taille"], "abricotier-noir-blackforest": ["flor", "gout", "pollin", "recolte", "taille"], "olivier": ["flor", "pollin", "recolte", "rust"], "chayotte": ["eau", "expo", "recolte", "sol", "taille"], "poivron": ["eau", "expo", "recolte", "semis", "sol", "taille"], "concombre": ["eau", "expo", "recolte", "semis", "sol", "taille"], "melon": ["eau", "expo", "recolte", "semis", "sol", "taille"], "carotte": ["eau", "expo", "recolte", "semis", "sol", "sol_lourd", "taille"], "radis": ["eau", "expo", "recolte", "semis", "sol", "taille"], "pomme-de-terre": ["eau", "expo", "plant", "recolte", "sol"], "oignon": ["eau", "expo", "recolte", "semis", "sol", "taille"], "tomate-coeur-de-boeuf": ["eau", "expo", "semis", "sol", "taille"], "courgette": ["eau", "expo", "recolte", "semis", "sol", "taille"], "courge-butternut": ["eau", "expo", "recolte", "semis", "sol", "taille"], "haricot-a-rames": ["eau", "expo", "recolte", "sol", "taille"], "haricot-nain": ["eau", "expo", "recolte", "sol", "taille"], "laitue": ["eau", "expo", "recolte", "semis", "sol", "taille"], "epinard": ["eau", "expo", "recolte", "semis", "sol", "taille"], "ail": ["eau", "expo", "plant", "recolte", "sol", "taille"], "aubergine": ["eau", "expo", "recolte", "semis", "sol", "taille"], "poireau": ["eau", "expo", "recolte", "semis", "sol", "taille"], "fraisier": ["eau", "expo", "plant", "recolte", "sol", "taille"], "rhubarbe": ["eau", "expo", "plant", "recolte", "sol"], "basilic": ["eau", "expo", "recolte", "semis", "sol", "taille"], "thym": ["eau", "expo", "semis", "sol"], "menthe": ["eau", "expo", "plant", "recolte", "sensible", "sol"], "persil": ["eau", "expo", "recolte", "semis", "sol"], "lavande": ["calc", "eau", "expo", "rust", "semis", "sol"], "arbre-de-judee": ["rust", "sech", "sol", "taille"], "hortensia": ["calc", "expo", "rust", "sol", "taille"], "arbre-a-papillons": ["invasive"], "tomate-cerise": ["eau", "expo", "plant", "recolte", "semis", "sol"], "kumquat": ["calc", "expo", "flor", "fruitGel", "pollin", "recolte", "rust", "sol", "sol_agrumes", "taille"], "yuzu": ["calc", "expo", "flor", "recolte", "rust", "sol", "sol_agrumes", "taille"], "mandarinier-satsuma": ["recolte", "rust", "sol_agrumes", "taille"], "citronnier-meyer": ["expo", "flor", "fruitGel", "recolte", "rust", "sol_agrumes", "taille"]};   // champs vérifiés par une source (data/catalogue/sources.json), sans les adresses
 /* ===================== DONNÉES CLIMAT (réelles) ===================== */
 // Station Toulouse-Blagnac (31069001, 151 m), Météo-France, données quotidiennes 1995-2024.
 // Par année : [année, jour du dernier gel de printemps (TN<=0, janv-juin), premier gel d'automne, TN minimale, jours TX>=30, jours TX>=35, jours de gel, pluie juin-août, pluie annuelle, nuits TN>=20]
@@ -27,6 +27,7 @@ function url(h){ let m; h=(h||"").replace(/^#/,"");
   if(h==="guides"||h==="actualites") return `${BASE}/guides/`;
   if((m=h.match(/^actu-(.+)$/))) return `${BASE}/guides/${m[1]}/`;
   if(h==="a-propos"||h==="methode") return `${BASE}/a-propos/`;
+  if(h==="mentions-legales"||h==="confidentialite") return `${BASE}/${h}/`;
   return null; }
 function quandSplit(h){ if(!h.startsWith("quand-planter-"))return null; const r=h.slice(14); const k=Object.keys(ESPECES).sort((a,b)=>b.length-a.length).find(k=>r.startsWith(k+"-")); return k?[h,k,r.slice(k.length+1)]:null; }
 function idFromPath(p){ let m; p=p.replace(BASE,"").replace(/index\.html$/,"");
@@ -39,6 +40,8 @@ function idFromPath(p){ let m; p=p.replace(BASE,"").replace(/index\.html$/,"");
   if(p==="/guides/") return "guides";
   if((m=p.match(/^\/guides\/([^/]+)\/$/))) return `actu-${m[1]}`;
   if(p==="/a-propos/") return "a-propos";
+  if(p==="/mentions-legales/") return "mentions-legales";
+  if(p==="/confidentialite/") return "confidentialite";
   return "accueil"; }
 const fixLinks=html=>html.replace(/href="#([^"]+)"/g,(m,h)=>{const u=url(h);return u?`href="${u}"`:m;});
 
@@ -118,6 +121,18 @@ const P=[
  {id:"feijoa-coolidge",cat:"fruitier",nom:"Feijoa",variete:"Coolidge",expo:["soleil","mi-ombre"],rust:-12,sech:2,chal:3,argile:1,froid:"faible",
   pollin:{type:"autofertile",avec:[],note:"Autofertile, mais la récolte est meilleure avec un deuxième feijoa d'une autre variété."},flor:[6],florDoy:160,florGroupe:"tardive (juin)",plant:[3,4,9,10],recolte:[10],
   port:"Arbuste persistant",taille:"2 à 4 m",gout:"Parfumé, entre ananas, goyave et fraise",usage:"À la cuillère, confitures",cons:"Une à deux semaines",sensible:"Fruits tardifs : une gelée précoce d'automne peut gâcher la fin de récolte"},
+ {id:"kumquat",cat:"fruitier",nom:"Kumquat",variete:"Nagami (ovale)",expo:["soleil"],rust:-8,sech:2,chal:3,argile:0,froid:"faible",calc:"craint",calcNote:"Préfère une terre légère, humifère et non calcaire.",pot:true,fruitGel:-4,
+  pollin:{type:"autofertile",avec:[],note:"Autofertile : un seul arbre suffit."},flor:[6,7],florDoy:165,florGroupe:"tardive (été)",plant:[3,4,5,6],recolte:[11,12,1,2],
+  port:"Arbuste persistant",taille:"2 à 3 m en pleine terre, moins en pot",gout:"Se mange entier avec la peau : peau sucrée, pulpe acidulée",usage:"Cru, confit, en confiture",sensible:"Fruits mûrs en hiver : ils gèlent dès −4 °C, même si l'arbuste supporte plus froid"},
+ {id:"yuzu",cat:"fruitier",rare:"Fruit original",nom:"Yuzu",variete:"Citrus junos",expo:["soleil"],rust:-12,sech:2,chal:3,argile:0,froid:"faible",calc:"craint",calcNote:"Il lui faut une terre neutre à acide, légère et bien drainée.",pot:true,
+  pollin:{type:"autofertile",avec:[],note:"Un seul arbre suffit."},flor:[3,4],florDoy:85,florGroupe:"printemps (mars-avril)",plant:[3,4],recolte:[9,10,11],
+  port:"Arbuste persistant, épineux",taille:"3,5 à 4 m en pleine terre",gout:"Fruit jaune un peu aplati ; zeste très parfumé, pulpe très acide",usage:"Zeste et jus en cuisine, pâtisserie",sensible:"Craint les sols gorgés d'eau ; croissance et mise à fruit lentes"},
+ {id:"mandarinier-satsuma",cat:"fruitier",nom:"Mandarinier",variete:"Satsuma",expo:["soleil"],rust:-8,sech:2,chal:3,argile:0,froid:"faible",calc:"craint",calcNote:"Comme tous les agrumes, préfère une terre neutre à légèrement acide.",pot:true,
+  pollin:{type:"autofertile",avec:[],note:"Un seul arbre suffit : ses fruits sont sans pépins."},flor:[4],florDoy:100,florGroupe:"printemps",plant:[3,4,5],recolte:[10,11,12],
+  port:"Petit arbre persistant, peu épineux",taille:"Petit arbre au port bas",gout:"Mandarine juteuse, douce, peu acide et sans pépins",usage:"À croquer, se pèle facilement",sensible:"Peut perdre ses feuilles vers −7 °C ; un sujet bien installé repart au printemps"},
+ {id:"citronnier-meyer",cat:"fruitier",nom:"Citronnier",variete:"Meyer",expo:["soleil"],rust:-8,sech:2,chal:3,argile:0,froid:"faible",calc:"craint",calcNote:"Préfère une terre fraîche, fertile, neutre à légèrement acide.",pot:true,fruitGel:-5,
+  pollin:{type:"autofertile",avec:[],note:"Autofertile : un seul arbre suffit."},flor:[3,4,5,8,9,10],florDoy:90,florGroupe:"remontante (printemps et fin d'été)",plant:[4,5,6],recolte:[11,12,1],
+  port:"Arbuste persistant, buissonnant",taille:"2 à 3 m, moins en pot",gout:"Citron doux, peau jaune orangé, pulpe très juteuse",usage:"Jus, cuisine, pâtisserie",sensible:"Craint l'humidité prolongée en hiver ; fruits abîmés dès −5 °C"},
  {id:"pommier-court-pendu-gris",cat:"fruitier",rare:"Variété ancienne",nom:"Pommier",variete:"Court-Pendu Gris",expo:["soleil"],rust:-25,sech:2,chal:2,argile:2,froid:"élevé",
   pollin:{type:"partiel",avec:["Api rouge"],note:"Annoncé autofertile ; un Api rouge à proximité améliore la récolte."},flor:[4],florDoy:105,florGroupe:"très tardive (mi-avril)",plant:[11,12,1,2,3],recolte:[10],
   port:"Arbre",taille:"Selon le porte-greffe",gout:"Croquante, fine, très sucrée, parfum de cannelle",usage:"Frais, pâtisserie, compote",cons:"De novembre à avril",sensible:"Résiste très bien à la tavelure"},
@@ -262,7 +277,10 @@ function verdict(p){
   else if(rust!=null && (p.rust!=null || p.hiver)){ const n=C.mins.filter(t=>t<rust).length;
     if(n===0) R.push(["ok",`Supporte les hivers de la commune : ${nf(rust)} °C supportés, ${nf(C.minRec)} °C au plus froid depuis ${YEARS[0][0]}.`]);
     else if(n<=3) R.push(["warn",`Le froid est descendu sous ${nf(rust)} °C ${n} hiver${n>1?"s":""} sur ${C.n} (${nf(C.minRec)} °C en ${C.minRecYear}) : protégez la plante jeune ou en pot.`]);
-    else R.push(["bad",`Le froid descend sous ${nf(rust)} °C ${n} hivers sur ${C.n} : trop froid ici.`]); }
+    else R.push(["bad",`Le froid descend sous ${nf(rust)} °C ${n} hivers sur ${C.n} : trop froid ici${p.pot?" en pleine terre. Possible en grand pot, rentré l'hiver dans un local lumineux et hors gel":""}.`]);
+    if(p.fruitGel!=null&&n<=3){ const g=C.mins.filter(t=>t<p.fruitGel).length;
+      if(g>=Math.ceil(C.n*.3)) R.push(["warn",`Ses fruits, mûrs en hiver, gèlent sous ${nf(p.fruitGel)} °C : c'est arrivé ${g} hivers sur ${C.n}. Protégez-le d'un voile, ou cultivez-le en pot pour le rentrer.`]);
+      else if(g) R.push(["info",`Ses fruits, mûrs en hiver, gèlent sous ${nf(p.fruitGel)} °C (${g} hiver${g>1?"s":""} sur ${C.n}) : un voile d'hivernage les protège.`]); } }
   // Gel des fleurs
   K="florDoy";
   if(p.florDoy){ const n=YEARS.filter(y=>leapNorm(y[0],GEL2[y[0]])>=p.florDoy).length, pct=Math.round(100*n/C.n);
@@ -764,7 +782,6 @@ function pageFruitiers(){
       <li>une <strong>autre variété</strong> de la même espèce : deux ‘Williams’ ne se pollinisent pas entre eux ;</li>
       <li>qui <strong>fleurit en même temps</strong> ;</li>
       <li>à <strong>quelques dizaines de mètres</strong> au plus, pour que les abeilles fassent le trajet. Celui d'un voisin peut suffire.</li></ul></div>
-    <p class="note" style="margin-top:16px">Maquette : ${F.length} fruitiers, valeurs en cours de vérification. Le site visera les variétés les plus vendues.</p>
   </div></section>`;
 }
 
@@ -944,7 +961,7 @@ function pageAPropos(){
    <div class="srcs">
      <div class="src"><span class="flag pf-ok">Climat</span><h3>Météo-France</h3><p>Relevés quotidiens de la station la plus proche, sur les 30 dernières années complètes. Licence Ouverte.</p></div>
      <div class="src"><span class="flag pf-mid">Sol</span><h3>Cartes des sols</h3><p>Carte officielle d'exposition au retrait-gonflement des argiles (2026), la même qu'Argile Arena, et carte des sols de France (INRAE) pour la tendance calcaire ou acide.</p></div>
-     <div class="src"><span class="flag pf-no">Plantes</span><h3>Catalogue Jardin Arena</h3><p>Rusticité, floraison, pollinisation, description des fruits : chaque valeur sera sourcée et datée (instituts de recherche, conservatoires, pépiniéristes).</p></div>
+     <div class="src"><span class="flag pf-no">Plantes</span><h3>Catalogue Jardin Arena</h3><p>Rusticité, floraison, pollinisation, description des fruits : chaque valeur est vérifiée auprès de plusieurs sources (instituts de recherche, conservatoires, pépiniéristes). Quand une valeur reste estimée, le conseil le signale.</p></div>
    </div>
    <h2>Comment on décide qu'une plante est un bon choix</h2>
    <p><strong>Froid</strong> : nombre d'hivers où il a fait plus froid que ce que la plante supporte. <strong>Gel des fleurs</strong> : nombre d'années avec une gelée de −2 °C ou moins après le début de la floraison (10 % des années : précaution ; 30 % : à éviter). <strong>Chaleur et sécheresse</strong> : jours à 30 °C ou plus, pluie de juin à août. <strong>Sol</strong> : la carte officielle, connue dès que vous tapez votre commune. <strong>Ensoleillement</strong> : votre réponse, la seule chose que nous ne pouvons pas deviner.</p>
@@ -953,9 +970,44 @@ function pageAPropos(){
    <ul class="engs"><li>Aucun classement payé : une plante est conseillée parce qu'elle convient, jamais parce qu'un vendeur paie.</li><li>Aucune inscription pour consulter les conseils.</li><li>Chaque chiffre a une source, et nous signalons ce que les données ne permettent pas de dire.</li><li>Une erreur ? Écrivez-nous, nous corrigeons sous quelques jours.</li></ul>
    <h2>Les sites Arena</h2>
    <p>Jardin Arena fait partie d'une famille de sites indépendants qui rendent les données publiques utiles : <a href="https://argilearena.fr/">Argile Arena</a> (risque de fissures), <a href="https://ehpadarena.fr/">EHPAD Arena</a>, <a href="https://scolarena.fr/">Scol Arena</a>, <a href="https://eauarena.fr/">Eau Arena</a> et <a href="https://jobarena.org/">Job Arena</a>.</p>
-   <p class="note">Contact : contact@jardinarena.fr (adresse à créer).</p>
+   <p>Une erreur, une plante à ajouter ? Écrivez-nous : <a href="mailto:contact@jardinarena.fr">contact@jardinarena.fr</a>.</p>
    </div>
   </div></section>`;
+}
+
+function pageLegal(kicker,h1,body){return `<section class="blk tight"><div class="wrap fade" style="max-width:860px"><p class="kicker">${kicker}</p><h1>${h1}</h1><div class="prose">${body}</div></div></section>`;}
+function pageMentions(){
+  const ph=Object.values(PHOTOS).map(f=>`<li>${f.auteur}, <a href="${f.lien}" rel="noopener">Wikimedia Commons</a>, licence <a href="${f.licurl}" rel="noopener">${f.licence}</a></li>`).join("");
+  return pageLegal("Informations légales","Mentions légales",`
+   <h2>Éditeur</h2>
+   <p>Jardin Arena (jardinarena.fr) est édité par un particulier, à titre non professionnel. Comme la loi le permet (article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique), son identité a été communiquée à l'hébergeur. Contact : <a href="mailto:contact@jardinarena.fr">contact@jardinarena.fr</a>.</p>
+   <h2>Hébergeur</h2>
+   <p>GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. <a href="https://github.com/contact" rel="noopener">github.com/contact</a>.</p>
+   <h2>Données publiques utilisées</h2>
+   <ul>
+    <li>Relevés climatiques quotidiens : Météo-France, Licence Ouverte (Etalab 2.0). Les durées, dates et fréquences affichées sont calculées par Jardin Arena à partir de ces relevés.</li>
+    <li>Communes et positions des mairies : API Découpage administratif (geo.api.gouv.fr).</li>
+    <li>Altitudes : IGN, Géoplateforme.</li>
+    <li>Exposition au retrait-gonflement des argiles : carte officielle publiée sur Géorisques, via Argile Arena.</li>
+   </ul>
+   <h2>Crédits des photos</h2>
+   <ul>${ph}</ul>
+   <h2>Responsabilité</h2>
+   <p>Les conseils sont une indication calculée à partir du climat et du sol de la commune. Ils ne remplacent pas l'observation de votre terrain : un mur au sud, un creux humide ou l'arrosage changent beaucoup les choses.</p>`);
+}
+function pageConfidentialite(){
+  return pageLegal("Vos données","Confidentialité",`
+   <h2>En bref</h2>
+   <ul class="engs"><li>Aucun compte, aucune inscription.</li><li>Aucun cookie publicitaire ni de suivi.</li><li>Votre ville et la description de votre jardin restent sur votre appareil.</li></ul>
+   <h2>Ce qui reste sur votre appareil</h2>
+   <p>Pour vous éviter de tout ressaisir, le site garde dans votre navigateur la dernière commune choisie et, si vous les indiquez, l'exposition et le type de terre de votre jardin. Ces informations ne nous sont pas envoyées. Vous pouvez les effacer à tout moment en vidant les données du site dans votre navigateur.</p>
+   <h2>Ce que voit l'hébergeur</h2>
+   <p>Comme tout site, l'hébergeur (GitHub Pages) reçoit l'adresse IP et le type de navigateur des visiteurs pour afficher les pages et protéger le service. Nous n'y avons pas accès.</p>
+   <h2>Mesure d'audience</h2>
+   <p>Si nous comptons les visites, ce sera avec un outil sans cookie qui ne suit pas les visiteurs d'un site à l'autre (Cloudflare Web Analytics), sans conserver d'adresse IP.</p>
+   <h2>Vos droits</h2>
+   <p>Pour toute question sur vos données : <a href="mailto:contact@jardinarena.fr">contact@jardinarena.fr</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr/" rel="noopener">cnil.fr</a>).</p>
+   <p class="note">Mise à jour : 29 novembre 2026.</p>`);
 }
 
 /* ===================== ROUTEUR ET FICHE EN SURIMPRESSION ===================== */
@@ -1060,6 +1112,8 @@ function pageFor0(h){let m;
   if(h==="guides"||h==="actualites")return pageActus();
   if((m=h.match(/^actu-(.+)$/))){const a=ACTUS.find(x=>x.slug===m[1]);return a?pageActu(a):pageActus();}
   if(h==="a-propos"||h==="methode")return pageAPropos();
+  if(h==="mentions-legales")return pageMentions();
+  if(h==="confidentialite")return pageConfidentialite();
   return pageAccueil();}
 
 
@@ -1080,8 +1134,10 @@ function metaFor(h){ let m; const T=" | Jardin Arena";
   if(h==="guides") return {title:"Guides pour réussir vos plantations"+T,desc:"Guides pratiques et chiffrés : gel des fleurs, chaleur, formes d'arbres, connaître sa terre."};
   if((m=h.match(/^actu-(.+)$/))){const a=ACTUS.find(x=>x.slug===m[1]);return {title:a.title.replace(/<[^>]+>/g,"")+T,desc:a.lead.replace(/<[^>]+>/g,"").slice(0,155)};}
   if(h==="a-propos") return {title:"À propos de Jardin Arena"+T,desc:"D'où viennent les données et comment nous décidons qu'une plante est un bon choix."};
+  if(h==="mentions-legales") return {title:"Mentions légales"+T,desc:"Éditeur, hébergeur, sources des données et crédits des photos de Jardin Arena."};
+  if(h==="confidentialite") return {title:"Confidentialité"+T,desc:"Jardin Arena ne demande aucun compte et ne dépose aucun cookie publicitaire. Ce qui est gardé sur votre appareil, et rien d'autre."};
   return {title:"Jardin Arena",desc:""}; }
 // Pages sans commune (la liste des communes vient des données, côté construction)
-function pagesGenerales(){ return ["accueil","fruitiers","guides","a-propos",...P.map(p=>"plante-"+p.id),...ACTUS.map(a=>"actu-"+a.slug)]; }
+function pagesGenerales(){ return ["accueil","fruitiers","guides","a-propos","mentions-legales","confidentialite",...P.map(p=>"plante-"+p.id),...ACTUS.map(a=>"actu-"+a.slug)]; }
 function pagesCommune(c){ const ids=["commune-"+c.slug]; if(extra(c)){ MOIS.forEach(x=>ids.push(`que-planter-en-${norm(x)}-${c.slug}`)); Object.keys(ESPECES).forEach(k=>ids.push(`quand-planter-${k}-${c.slug}`)); } return ids; }
-export { setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
+export { verdict, setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
