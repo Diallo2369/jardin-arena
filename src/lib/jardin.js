@@ -1168,7 +1168,6 @@ function pageQuand(c,k){
       <li><span class="dot info"></span><span>${p.nom==="Tomate"?"La tomate":"Cette plante"} ne pousse vraiment qu'avec des nuits au-dessus de 10 °C : à ${c.nom}, c'est ${debutQuinzaine(NUITS10)}. Planter plus tôt ne fait pas gagner de temps.</span></li>
       <li><span class="dot warn"></span><span>Si une nuit froide est annoncée après la plantation, couvrez d'un voile d'hivernage.</span></li>`:`
       ${arbre?`<li><span class="dot info"></span><span>${p.cat==="fruitier"?"L'arbre":"La plante"} se plante de préférence au repos, en dehors des fortes chaleurs : ${moisLong(moisRange(p.plant||[])).replace(" → "," à ")} à ${c.nom}.</span></li>`:""}
-      ${!arbre&&!bulbeFleur&&p.recolte&&p.recolte.length?`<li><span class="dot info"></span><span>Récolte : ${moisLong(moisRange(p.recolte)).replace(" → "," à ")}.</span></li>`:""}
       ${argNiveau(c)==="souvent argileux"?`<li><span class="dot info"></span><span>Le sol est souvent argileux à ${c.nom} : évitez de planter juste après de fortes pluies, quand la terre colle.</span></li>`:""}`}
     </ul>
     <h2 style="margin-top:48px">Quelle variété à ${c.nom}</h2>
