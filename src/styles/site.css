@@ -72,8 +72,8 @@ footer .logo .la{color:rgba(255,255,255,.7)}
 .sugg button:hover,.sugg button:focus{background:var(--soft)}
 .sugg .no{padding:12px 18px;color:var(--muted);font-size:15px}
 /* héros accueil */
-.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);align-items:center}
-.hero .pic{justify-self:end;width:100%;max-width:420px}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero .pic{justify-self:end;width:100%;max-width:470px}.hero .pic svg{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(60,45,20,.12))}
 .hero svg{width:100%;height:auto;display:block}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.hero .pic{justify-self:start;max-width:300px}}
 @media(max-width:600px){.hero .pic{display:none}}
