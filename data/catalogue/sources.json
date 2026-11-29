@@ -4948,5 +4948,28 @@
    ],
    "note": ""
   }
+ },
+ "_associations": {
+  "note": "Associations retenues seulement si elles figurent dans au moins une fiche d'organisme public ou associatif ; contradictions écartées.",
+  "src": [
+   "https://www.jura.ch/Htdocs/Files/v/44265.pdf/Departements/DEN/ENV/Jardins-vivants/feuil-fiche0phyto_201209_04.pdf?download=1",
+   "https://fredon.fr/aura/sites/default/files/Publications/fiche-conseil_auvergne_associations_web.pdf",
+   "https://www.parc-naturel-chevreuse.fr/sites/default/files/media/fiche_-_les_associations_de_plantes_idf.pdf",
+   "https://www.villedemutzig.fr/wp-content/uploads/2026/06/Bien-associer-les-legumes-au-potager.pdf",
+   "https://goodfood.brussels/sites/default/files/inline-files/Fiche_1B_Bon_voisinage_Associations.pdf",
+   "https://www.jardiner-malin.fr/fiche/marier-legumes-association.html",
+   "https://www.jardiner-malin.fr/fiche/associations-cultures.html",
+   "https://www.jardiner-malin.fr/fiche/plantes-compagnes-tomate.html",
+   "https://www.jardiner-malin.fr/fiche/ces-associations-de-legumes-au-potager-donnent-vraiment-des-recoltes-plus-abondantes-cet-ete.html",
+   "https://www.consoglobe.com/?p=335404",
+   "https://www.consoglobe.com/?p=335965",
+   "https://www.consoglobe.com/?p=333049",
+   "https://www.consoglobe.com/?p=335903",
+   "https://www.consoglobe.com/?p=335415",
+   "https://www.consoglobe.com/association-de-plantes-cg?amp",
+   "https://www.consoglobe.com/?p=10373497",
+   "https://www.lavenir.net/lifestyle/2018/04/10/mariage-heureux-et-bonnes-associations-au-potager-JE7HL7FMQ5B6ZEEKBLYSOF76QU/",
+   "https://www.noovomoi.ca/style-et-maison/plantes-et-jardin/article.bonnes-associations-plantes-potager.1.1411606.html"
+  ]
  }
 }

@@ -28,6 +28,8 @@ function url(h){ let m; h=(h||"").replace(/^#/,"");
   if((m=h.match(/^actu-(.+)$/))) return `${BASE}/guides/${m[1]}/`;
   if(h==="a-propos"||h==="methode") return `${BASE}/a-propos/`;
   if(h==="mentions-legales"||h==="confidentialite") return `${BASE}/${h}/`;
+  if(h==="a-cote") return `${BASE}/que-planter-a-cote/`;
+  if((m=h.match(/^a-cote-(.+)$/))) return `${BASE}/que-planter-a-cote/${m[1]}/`;
   return null; }
 function quandSplit(h){ if(!h.startsWith("quand-planter-"))return null; const r=h.slice(14); const k=Object.keys(ESPECES).sort((a,b)=>b.length-a.length).find(k=>r.startsWith(k+"-")); return k?[h,k,r.slice(k.length+1)]:null; }
 function idFromPath(p){ let m; p=p.replace(BASE,"").replace(/index\.html$/,"");
@@ -41,6 +43,8 @@ function idFromPath(p){ let m; p=p.replace(BASE,"").replace(/index\.html$/,"");
   if((m=p.match(/^\/guides\/([^/]+)\/$/))) return `actu-${m[1]}`;
   if(p==="/a-propos/") return "a-propos";
   if(p==="/mentions-legales/") return "mentions-legales";
+  if(p==="/que-planter-a-cote/") return "a-cote";
+  if((m=p.match(/^\/que-planter-a-cote\/([^/]+)\/$/))) return `a-cote-${m[1]}`;
   if(p==="/confidentialite/") return "confidentialite";
   return "accueil"; }
 const fixLinks=html=>html.replace(/href="#([^"]+)"/g,(m,h)=>{const u=url(h);return u?`href="${u}"`:m;});
@@ -838,7 +842,7 @@ function pagePlante(p,modal){
     ${PH(p.id)?`<figure class="pphoto fade"><img src="${PH(p.id).src}" alt="${p.nom}"><figcaption>${credit(PH(p.id))}</figcaption></figure>`:""}<div class="phero fade">${PH(p.id)?"":av(p)}<div><p class="kicker" style="margin:0 0 6px">${CATL[p.cat]} · ${shortPort(p)}</p><h1>${p.nom} <span style="color:var(--muted);font-weight:600">‘${p.variete}’</span></h1></div></div>
     ${!c?`<div class="verdict choisir"><div><div class="big">Va-t-il réussir chez vous ?</div><p style="margin-top:6px">Indiquez votre commune : nous comparons ses besoins aux gelées, aux étés et au sol de chez vous.</p>${searchBox("qp")}</div></div>`:`<div class="verdict ${v.lvl}"><span class="vicon ${v.lvl}">${v.lvl==="ok"?"✓":v.lvl==="warn"?"!":"×"}</span><div><div class="big">${headline}</div>${first?`<p style="margin-top:6px">${first[1]}</p>`:`<p style="margin-top:6px">Le climat et le sol de la commune lui conviennent.</p>`}${v.est?`<p class="estnote">${estPhrase(v)}</p>`:""}</div></div>`}
     <div class="keys">${keys.map(([k,x])=>`<div class="key"><div class="k">${k}</div><div class="v">${x}</div></div>`).join("")}</div>
-    ${especeDe(p)&&extra(c)?`<a class="month-cta" href="#quand-planter-${especeDe(p)}-${c.slug}">Quand planter ${ESPECES[especeDe(p)].lbl} à ${c.nom} <i>→</i></a>`:""}${ARBRE_GREFFE(p)?`<a class="month-cta" href="#actu-scion-gobelet-demi-tige-haute-tige-premiere-recolte">Scion, gobelet ou demi-tige : quel arbre acheter, et quand récolter ? <i>→</i></a>`:""}
+    ${especeDe(p)&&extra(c)?`<a class="month-cta" href="#quand-planter-${especeDe(p)}-${c.slug}">Quand planter ${ESPECES[especeDe(p)].lbl} à ${c.nom} <i>→</i></a>`:""}${assocDe(p)?`<a class="month-cta" href="#a-cote-${assocDe(p)}">Que planter à côté ${ASSOC[assocDe(p)].lbl} ? <i>→</i></a>`:""}${ARBRE_GREFFE(p)?`<a class="month-cta" href="#actu-scion-gobelet-demi-tige-haute-tige-premiere-recolte">Scion, gobelet ou demi-tige : quel arbre acheter, et quand récolter ? <i>→</i></a>`:""}
   </div></section>
   ${(pol.type==="autosterile"||pol.type==="partiel"||pol.type==="male")?`<section class="blk tight" style="padding-bottom:0"><div class="wrap" style="max-width:960px"><div class="poll">
     <span class="av fruitier" style="width:60px;height:60px;border-radius:18px">${ICO.fruitier}</span>
@@ -1121,6 +1125,68 @@ function pageConfidentialite(){
    <p class="note">Mise à jour : 29 novembre 2026.</p>`);
 }
 
+/* ===================== ASSOCIATIONS AU POTAGER ===================== */
+// Associations reconnues par plusieurs guides (sources internes : data/catalogue/sources.json, clé _associations)
+const ASSOC={
+  tomate:{lbl:"des tomates",nom:"Tomate",ref:"tomate-coeur-de-boeuf",
+    avec:[["basilic","Ses fleurs attirent les insectes qui pollinisent la tomate."],["persil",""],["carotte",""],["poireau","Les deux poussent mieux côte à côte."],["oignon",""],["laitue","Elle profite de l'ombre légère des pieds de tomate en été."]],
+    eviter:[["pomme-de-terre","De la même famille, elles attrapent le même mildiou."],["concombre",""],["fenouil","Il gêne la plupart de ses voisins."]]},
+  poireau:{lbl:"des poireaux",nom:"Poireau",ref:"poireau",
+    avec:[["carotte","Chacun éloigne la mouche de l'autre, la carotte limite la teigne du poireau."],["celeri-rave",""],["fraisier",""],["tomate-coeur-de-boeuf",""],["epinard",""]],
+    eviter:[["haricot-nain","Les alliacées freinent les haricots et les pois."],["petit-pois-a-rames",""],["oignon","De la même famille, ils ont les mêmes maladies."]]},
+  carotte:{lbl:"des carottes",nom:"Carotte",ref:"carotte",
+    avec:[["poireau","Son odeur éloigne la mouche de la carotte."],["oignon","Carotte et oignon éloignent chacun la mouche de l'autre."],["ail",""],["echalote",""],["radis","Semé dans le même rang, il se récolte avant de gêner les carottes."],["laitue",""]],
+    eviter:[["betterave",""],["menthe",""]]},
+  oignon:{lbl:"des oignons",nom:"Oignon",ref:"oignon",
+    avec:[["carotte","Elle éloigne la mouche de l'oignon."],["betterave",""],["fraisier",""],["panais",""]],
+    eviter:[["haricot-nain","Les alliacées freinent les haricots et les pois."],["petit-pois-a-rames",""],["chou-cabus",""],["poireau","De la même famille, ils ont les mêmes maladies."]]},
+  courgette:{lbl:"des courgettes",nom:"Courgette",ref:"courgette",
+    avec:[["haricot-nain",""],["petit-pois-a-rames",""],["radis",""],["oignon",""]],
+    eviter:[["pomme-de-terre",""],["concombre","Ils se transmettent les mêmes maladies."]]},
+  "pomme-de-terre":{lbl:"des pommes de terre",nom:"Pomme de terre",ref:"pomme-de-terre",
+    avec:[["petit-pois-a-rames","Le pois nain, intercalé entre les rangs, gêne le doryphore."],["feve",""],["haricot-nain",""]],
+    eviter:[["tomate-coeur-de-boeuf","De la même famille, elles attrapent le même mildiou."],["courgette",""],["courge-butternut",""],["concombre",""]]},
+  haricot:{lbl:"des haricots",nom:"Haricot",ref:"haricot-nain",
+    avec:[["sarriette","Elle éloigne le puceron noir et parfume les haricots."],["carotte",""],["concombre",""],["mais-doux","Avec la courge, ce sont les « trois sœurs » : le maïs sert de tuteur, le haricot enrichit le sol."],["courge-butternut",""],["pomme-de-terre",""]],
+    eviter:[["ail","Les alliacées freinent les haricots."],["oignon",""],["poireau",""],["echalote",""],["petit-pois-a-rames",""]]},
+  fraisier:{lbl:"des fraisiers",nom:"Fraisier",ref:"fraisier",
+    avec:[["ail",""],["poireau",""],["epinard",""],["oignon",""]],eviter:[]},
+  chou:{lbl:"des choux",nom:"Chou",ref:"chou-cabus",
+    avec:[["celeri-rave","Avec la tomate, il éloigne la piéride du chou."],["thym","Les aromatiques brouillent l'odeur du chou pour ses ravageurs."],["sauge",""],["menthe",""],["laitue",""],["betterave","Leurs racines n'occupent pas la même profondeur."]],
+    eviter:[["ail",""],["oignon",""],["haricot-nain",""],["fraisier",""]]},
+  concombre:{lbl:"des concombres",nom:"Concombre",ref:"concombre",
+    avec:[["aneth",""],["basilic",""],["celeri-rave",""],["haricot-a-rames",""],["laitue",""],["oignon",""]],
+    eviter:[["pomme-de-terre",""],["tomate-coeur-de-boeuf",""],["courgette","Ils se transmettent les mêmes maladies."]]},
+  laitue:{lbl:"des salades",nom:"Laitue",ref:"laitue",
+    avec:[["carotte",""],["radis",""],["betterave",""],["haricot-nain",""],["epinard",""],["tomate-coeur-de-boeuf","Elle profite de l'ombre légère des tomates en été."]],
+    eviter:[["celeri-rave",""]]},
+  ail:{lbl:"de l'ail",nom:"Ail",ref:"ail",
+    avec:[["carotte",""],["fraisier",""],["tomate-coeur-de-boeuf",""],["concombre",""]],
+    eviter:[["haricot-nain","Les alliacées freinent les haricots et les pois."],["petit-pois-a-rames",""],["chou-cabus",""]]}
+};
+function pageAssocHub(){
+  return `<section class="blk tight"><div class="wrap fade" style="max-width:960px">
+   <p class="kicker">Associations au potager</p><h1>Que planter à côté de… ?</h1>
+   <p class="lead" style="max-width:none">Certaines plantes s'entraident au potager, d'autres se gênent. Choisissez un légume.</p>
+   <div class="partners" style="margin-top:22px">${Object.entries(ASSOC).map(([k,a])=>{const r=byId(a.ref);return `<a class="partner" href="#a-cote-${k}">${r?av(r):""}${a.nom}</a>`;}).join("")}</div>
+  </div></section>`;
+}
+function pageAssoc(k){
+  const a=ASSOC[k]; if(!a) return pageAssocHub();
+  const r=byId(a.ref);
+  const liste=(L,cls)=>`<ul class="reasons">${L.map(([id,why])=>{const q=byId(id);return q?`<li><span class="dot ${cls}"></span><span><a href="#plante-${q.id}">${q.nom}</a>${why?` : ${why.charAt(0).toLowerCase()+why.slice(1)}`:""}</span></li>`:"";}).join("")}</ul>`;
+  return `<div class="wrap"><p class="crumb"><a href="#accueil">Accueil</a> › <a href="#a-cote">Associations</a> › ${a.nom}</p></div>
+  <section class="blk tight"><div class="wrap fade" style="max-width:960px">
+   <h1>Que planter à côté ${a.lbl} ?</h1>
+   <p class="lead" style="max-width:none">Les bons voisins ${a.lbl} au potager, et ceux à tenir à distance.</p>
+   <h2 style="margin-top:36px">Bons voisins</h2>${liste(a.avec,"ok")}
+   ${a.eviter.length?`<h2 style="margin-top:36px">À éloigner</h2>${liste(a.eviter,"bad")}`:""}
+   <p class="note" style="margin-top:24px">Ces associations viennent de l'expérience des jardiniers et sont reprises par la plupart des guides. Elles ne remplacent pas la rotation des cultures : évitez de remettre la même famille au même endroit l'année suivante.</p>
+   ${r?`<a class="month-cta" href="#plante-${r.id}">${a.nom} : va-t-il réussir chez vous ? <i>→</i></a>`:""}
+   <a class="month-cta" href="#a-cote">Autres associations <i>→</i></a>
+  </div></section>`;
+}
+
 /* ===================== ROUTEUR ET FICHE EN SURIMPRESSION ===================== */
 /* ===================== PAGES D'ENTRÉE (recherche) ===================== */
 const ESPECES={
@@ -1142,6 +1208,7 @@ const ESPECES={
   rosier:{lbl:"un rosier",titre:"rosier",match:p=>/^Rosier/.test(p.nom)},
   tulipe:{lbl:"les tulipes",titre:"tulipes",match:p=>p.nom==="Tulipe"}
 };
+const assocDe=p=>Object.keys(ASSOC).find(k=>ASSOC[k].nom===p.nom||(k==="haricot"&&/^Haricot/.test(p.nom))||(k==="chou"&&p.id==="chou-cabus")||(k==="tomate"&&/^Tomate/.test(p.nom)));
 const especeDe=p=>Object.keys(ESPECES).find(k=>ESPECES[k].match(p));
 const moisSlug=n=>norm(MOIS[n-1]);
 const pourMois=(n)=>P.filter(p=>((p.plant||[]).includes(n)||(p.semis||[]).includes(n)||(p.tendre&&n===Math.ceil(new Date(Date.UTC(2025,0,NUITS10)).getUTCMonth()+1)))&&verdict(p).lvl!=="bad");
@@ -1210,6 +1277,7 @@ function pageQuand(c,k){
       ${arbre?`<li><span class="dot info"></span><span>${p.cat==="fruitier"?"L'arbre":"La plante"} se plante de préférence au repos, en dehors des fortes chaleurs : ${moisLong(moisRange(p.plant||[])).replace(" → "," à ")} à ${c.nom}.</span></li>`:""}
       ${argNiveau(c)==="souvent argileux"?`<li><span class="dot info"></span><span>Le sol est souvent argileux à ${c.nom} : évitez de planter juste après de fortes pluies, quand la terre colle.</span></li>`:""}`}
     </ul>
+    ${assocDe(p)?`<a class="month-cta" style="margin-top:24px" href="#a-cote-${assocDe(p)}">Que planter à côté ${ASSOC[assocDe(p)].lbl} ? <i>→</i></a>`:""}
     <h2 style="margin-top:48px">Quelle variété à ${c.nom}</h2>
     <div class="plist" style="margin-top:18px">${L.map(q=>carte(q,verdict(q))).join("")}</div>
     ${A.length?`<h2 style="margin-top:48px">Que planter à côté des ${E.titre}</h2>
@@ -1232,6 +1300,8 @@ function pageFor0(h){let m;
   if((m=h.match(/^actu-(.+)$/))){const a=ACTUS.find(x=>x.slug===m[1]);return a?pageActu(a):pageActus();}
   if(h==="a-propos"||h==="methode")return pageAPropos();
   if(h==="mentions-legales")return pageMentions();
+  if(h==="a-cote")return pageAssocHub();
+  if((m=h.match(/^a-cote-(.+)$/)))return pageAssoc(m[1]);
   if(h==="confidentialite")return pageConfidentialite();
   return pageAccueil();}
 
@@ -1253,10 +1323,12 @@ function metaFor(h){ let m; const T=" | Jardin Arena";
   if(h==="guides") return {title:"Guides pour réussir vos plantations"+T,desc:"Guides pratiques et chiffrés : gel des fleurs, chaleur, formes d'arbres, connaître sa terre."};
   if((m=h.match(/^actu-(.+)$/))){const a=ACTUS.find(x=>x.slug===m[1]);return {title:a.title.replace(/<[^>]+>/g,"")+T,desc:a.lead.replace(/<[^>]+>/g,"").slice(0,155)};}
   if(h==="a-propos") return {title:"À propos de Jardin Arena"+T,desc:"D'où viennent les données et comment nous décidons qu'une plante est un bon choix."};
+  if(h==="a-cote") return {title:"Que planter à côté de… ? Associations au potager"+T,desc:"Les bons voisins et les mauvais voisins des légumes du potager : tomates, poireaux, carottes, oignons, courgettes, haricots…"};
+  if((m=h.match(/^a-cote-(.+)$/))){const a=ASSOC[m[1]];return {title:`Que planter à côté ${a.lbl} ? Associations au potager`+T,desc:`Les bons voisins ${a.lbl} au potager, et les plantes à tenir à distance.`};}
   if(h==="mentions-legales") return {title:"Mentions légales"+T,desc:"Éditeur, hébergeur, sources des données et crédits des photos de Jardin Arena."};
   if(h==="confidentialite") return {title:"Confidentialité"+T,desc:"Jardin Arena ne demande aucun compte et ne dépose aucun cookie publicitaire. Ce qui est gardé sur votre appareil, et rien d'autre."};
   return {title:"Jardin Arena",desc:""}; }
 // Pages sans commune (la liste des communes vient des données, côté construction)
-function pagesGenerales(){ return ["accueil","fruitiers","guides","a-propos","mentions-legales","confidentialite",...P.map(p=>"plante-"+p.id),...ACTUS.map(a=>"actu-"+a.slug)]; }
+function pagesGenerales(){ return ["accueil","fruitiers","guides","a-propos","mentions-legales","confidentialite","a-cote",...Object.keys(ASSOC).map(k=>"a-cote-"+k),...P.map(p=>"plante-"+p.id),...ACTUS.map(a=>"actu-"+a.slug)]; }
 function pagesCommune(c){ const ids=["commune-"+c.slug]; if(extra(c)){ MOIS.forEach(x=>ids.push(`que-planter-en-${norm(x)}-${c.slug}`)); Object.keys(ESPECES).forEach(k=>ids.push(`quand-planter-${k}-${c.slug}`)); } return ids; }
 export { verdict, setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
