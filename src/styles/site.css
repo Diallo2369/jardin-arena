@@ -208,7 +208,7 @@ footer .logo .la{color:rgba(255,255,255,.7)}
 .when b{color:var(--ink);font-weight:600}
 .lg{display:inline-block;width:10px;height:10px;border-radius:3px}.lg.pl{background:var(--brand)}.lg.rc{background:var(--sun)}
 .pcard .taste{font-style:normal;font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pcard .taste::before{content:"Goût · ";color:var(--ink);font-weight:600}
+.pcard .taste::before{content:"Description · ";color:var(--ink);font-weight:600}
 .pcard .tip-w,.pcard .tip-b{font-size:13px;padding:7px 10px;margin-top:auto;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .pcard:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(40,50,30,.06),0 12px 32px rgba(40,50,30,.10)}
 .av{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center}

@@ -2564,5 +2564,602 @@
    ],
    "note": "La rusticité dépend aussi du drainage et de l'humidité d'hiver."
   }
+ },
+ "feve": {
+  "semis": {
+   "v": "février à avril ; octobre-décembre en climat doux",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/feve.html",
+    "https://www.fermedesaintemarthe.com/products/feve-aguadulce-a-tres-longue-cosse-ab-80-g"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à juillet",
+   "src": [
+    "https://www.fermedesaintemarthe.com/products/feve-aguadulce-a-tres-longue-cosse-ab-80-g"
+   ],
+   "note": "Ferme de Sainte Marthe, ‘Aguadulce à très longue cosse’."
+  },
+  "taille": {
+   "v": "90 à 100 cm",
+   "src": [
+    "https://www.fermedesaintemarthe.com/products/feve-aguadulce-a-tres-longue-cosse-ab-80-g"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "argileux ; frais, riche et bien drainé",
+   "src": [
+    "https://www.fermedesaintemarthe.com/products/feve-aguadulce-a-tres-longue-cosse-ab-80-g"
+   ],
+   "note": ""
+  },
+  "sech": {
+   "v": "redoute la chaleur et la sécheresse",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/feve.html"
+   ],
+   "note": ""
+  },
+  "chal": {
+   "v": "redoute la chaleur",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/feve.html"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "supporte jusqu'à −5 °C une fois levée",
+   "src": [
+    "https://lepotagerpermacole.fr/revue/37686"
+   ],
+   "note": ""
+  }
+ },
+ "echalote": {
+  "plant": {
+   "v": "février à avril (roses, demi-longues) ; octobre-novembre (grises)",
+   "src": [
+    "https://www.truffaut.com/echalote-plantation-culture-recolte.html",
+    "https://www.jardiner-malin.fr/fiche/echalote.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juillet-août",
+   "src": [
+    "https://www.truffaut.com/echalotte-melkior-calibre-15-35-filet-250-grammes-648222.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "feuilles de 20 à 40 cm",
+   "src": [
+    "https://www.truffaut.com/echalotte-melkior-calibre-15-35-filet-250-grammes-648222.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "tout sol, même argileux, s'il est bien drainé ; pourrit en sol humide",
+   "src": [
+    "https://www.truffaut.com/echalote-plantation-culture-recolte.html",
+    "https://www.jardiner-malin.fr/fiche/echalote.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosage seulement en sécheresse prolongée",
+   "src": [
+    "https://www.truffaut.com/echalote-plantation-culture-recolte.html"
+   ],
+   "note": ""
+  }
+ },
+ "mache": {
+  "semis": {
+   "v": "août à mi-octobre",
+   "src": [
+    "https://www.truffaut.com/mache-varietes-plantation-culture.html",
+    "https://www.truffaut.com/vilmorin-mache-verte-de-cambrai.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "fin novembre à mars",
+   "src": [
+    "https://www.futura-sciences.com/planete/definitions/plante-mache-19465/",
+    "https://www.jardiner-malin.fr/fiche/mache-roquette-cerfeuil-semis.html"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "−15 °C",
+   "src": [
+    "https://www.truffaut.com/vilmorin-mache-verte-de-cambrai.html",
+    "https://www.jardiner-malin.fr/actu/radis-mache-semis-automne.html"
+   ],
+   "note": ""
+  },
+  "chal": {
+   "v": "graines en dormance au-dessus de 22 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/mache-roquette-cerfeuil-semis.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "15 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/legumes-hiver-balcon.html"
+   ],
+   "note": ""
+  }
+ },
+ "betterave": {
+  "expo": {
+   "v": "soleil à mi-ombre",
+   "src": [
+    "https://www.truffaut.com/vilmorin-betterave-rouge-crapudine-serie-1.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "automne et hiver",
+   "src": [
+    "https://www.truffaut.com/vilmorin-betterave-rouge-crapudine-serie-1.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "30 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/betterave-crapaudine.html"
+   ],
+   "note": ""
+  },
+  "gout": {
+   "v": "chair rouge, ferme et sucrée",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/betterave-crapaudine.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "s'adapte à différents sols bien ameublis",
+   "src": [
+    "https://www.bricomarche.com/p/betterave-crapaudine/3539829803853"
+   ],
+   "note": "Fiche du semencier Caillard."
+  }
+ },
+ "chou-cabus": {
+  "semis": {
+   "v": "février à mai, fin août à septembre",
+   "src": [
+    "https://www.bricomarche.com/p/chou-cabus-coeur-de-boeuf-des-vertus/3539829804317"
+   ],
+   "note": "Fiche du semencier Caillard."
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.bricomarche.com/p/chou-cabus-coeur-de-boeuf-des-vertus/3539829804317"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "tous types, préfère les sols argileux",
+   "src": [
+    "https://www.bricomarche.com/p/chou-cabus-coeur-de-boeuf-des-vertus/3539829804317"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "sol neutre ou calcaire ; pH acide : hernie du chou",
+   "src": [
+    "https://grainotheque-caesug.grenoble.cnrs.fr/wp-content/uploads/2020/04/CHOU-CABUS-PRECOCE-DE-LOUVIERS.pdf"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosage régulier",
+   "src": [
+    "https://grainotheque-caesug.grenoble.cnrs.fr/wp-content/uploads/2020/04/CHOU-CABUS-PRECOCE-DE-LOUVIERS.pdf"
+   ],
+   "note": ""
+  }
+ },
+ "brocoli": {
+  "semis": {
+   "v": "mars sous abri ; mai-juin en place",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-brocoli.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juillet à octobre",
+   "src": [
+    "https://www.bricomarche.com/p/chou-brocoli-calabrese-natalino-bio-vilmorin/3182673361941"
+   ],
+   "note": "Fiche Vilmorin ‘Calabrese Natalino’."
+  },
+  "sol": {
+   "v": "frais, profond, humide et riche",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "craint le froid intense et le gel prolongé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-brocoli.html"
+   ],
+   "note": ""
+  }
+ },
+ "poiree": {
+  "semis": {
+   "v": "avril à juillet",
+   "src": [
+    "https://www.bricomarche.com/p/bette-poiree-verte-a-carde-blanche-vilmorin/3182670256219",
+    "https://www.jardiner-malin.fr/fiche/bette.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juillet à novembre",
+   "src": [
+    "https://www.bricomarche.com/p/poiree-verte-a-couper/3182670036781"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "profond, argileux ou sableux, humifère",
+   "src": [
+    "https://grainotheque-caesug.grenoble.cnrs.fr/wp-content/uploads/2020/04/BLETTES-A-COUPER.pdf"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "moyen si bien paillé",
+   "src": [
+    "https://grainotheque-caesug.grenoble.cnrs.fr/wp-content/uploads/2020/04/BLETTES-A-COUPER.pdf"
+   ],
+   "note": ""
+  }
+ },
+ "navet": {
+  "semis": {
+   "v": "mars-mai et juillet-août",
+   "src": [
+    "https://www.bricomarche.com/p/navet-rave-d-auvergne-hative/3539829810257"
+   ],
+   "note": "Fiche Caillard."
+  },
+  "recolte": {
+   "v": "mai-juillet et septembre-décembre",
+   "src": [
+    "https://www.bricomarche.com/p/navet-rave-d-auvergne-hative/3539829810257",
+    "https://www.bricomarche.com/p/navet-legume-des-vertus-marteau-gondian/3182670010798"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "−8 °C",
+   "src": [
+    "https://www.bricomarche.com/p/navet-de-nancy-a-feuille-entiere/3211500007971"
+   ],
+   "note": "Fiche Vilmorin ‘De Nancy à feuille entière’."
+  },
+  "chal": {
+   "v": "la chaleur intense nuit à sa saveur ; monte en graines au printemps",
+   "src": [
+    "https://www.v3r.net/wp-content/uploads/2026/02/Fiche_8-5x11_BS_Navet_Blanc-a-collet-violet_2026.pdf",
+    "https://fr.wikisource.org/wiki/Les_Plantes_potag%C3%A8res/Navet"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "apprécie l'humidité",
+   "src": [
+    "https://www.truffaut.com/graines-potageres-navet-blanc-globe-collet-violet-696470.html"
+   ],
+   "note": ""
+  }
+ },
+ "piment": {
+  "semis": {
+   "v": "février-mars sous abri",
+   "src": [
+    "https://www.jardiner-malin.fr/boutique/piment-gorria-type-espelette-30-graines-bio"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mi-mai",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/piment-d-espelette.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juillet à octobre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/piment-d-espelette.html",
+    "https://www.greenweez.com/produit/graines-de-piment-gorria-dit-despelette/1LASE0091"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "de 10 cm à 1,50 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/piment-d-espelette.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "humifère, riche",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/piment-d-espelette.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "régulier",
+   "src": [
+    "https://www.greenweez.com/produit/graines-de-piment-gorria-dit-despelette/1LASE0091"
+   ],
+   "note": ""
+  },
+  "rust": {
+   "v": "non rustique, craint le gel",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/poivron-piment.html"
+   ],
+   "note": ""
+  }
+ },
+ "roquette": {
+  "semis": {
+   "v": "mars à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/culture-roquette-semer-recolter.html",
+    "https://www.truffaut.com/vilmorin-roquette-cultivee.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "avril à novembre",
+   "src": [
+    "https://www.greenweez.com/produit/graines-de-roquette-cultivee/1LASE0033?ae=845"
+   ],
+   "note": ""
+  },
+  "chal": {
+   "v": "monte vite en graines par forte chaleur",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/culture-roquette-semer-recolter.html"
+   ],
+   "note": ""
+  },
+  "gout": {
+   "v": "épicée, poivrée et piquante",
+   "src": [
+    "https://www.greenweez.com/produit/graines-de-roquette-cultivee/1LASE0033?ae=845"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "tous types de sols",
+   "src": [
+    "https://www.bricomarche.com/p/bio-roquette-cultivee/3539829809602"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "15 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/legumes-hiver-balcon.html"
+   ],
+   "note": ""
+  }
+ },
+ "romarin": {
+  "rust": {
+   "v": "−15 °C (mieux en sol sec)",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/romarin.html",
+    "https://www.truffaut.com/romarin-varietes-culture-utilisation.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, drainé, même pauvre ou calcaire ; craint l'humidité l'hiver",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/romarin.html",
+    "https://www.truffaut.com/romarin-lot-de-2-plantes.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "tolère les sols calcaires",
+   "src": [
+    "https://www.truffaut.com/romarin-lot-de-2-plantes.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "résiste bien à la sécheresse",
+   "src": [
+    "https://www.truffaut.com/plant-romarin-bio-pot-1-litre-764695.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "printemps ou automne",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/romarin.html",
+    "https://www.jardiner-malin.fr/fiche/aromatiques-mediterraneennes-sec.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "1 à 1,5 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/romarin.html"
+   ],
+   "note": ""
+  }
+ },
+ "ciboulette": {
+  "rust": {
+   "v": "−20 °C",
+   "src": [
+    "https://www.truffaut.com/ciboulette-varietes-plantation-entretien.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil ou mi-ombre",
+   "src": [
+    "https://www.truffaut.com/ciboulette-ctr-1-litre-25071.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/ciboulette-ctr-1-litre-25071.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "avril à octobre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboulette-culture-semis.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "frais, bien drainé ; redoute l'eau stagnante",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboulette-culture-semis.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "20 cm",
+   "src": [
+    "https://www.truffaut.com/ciboulette-ctr-1-litre-25071.html"
+   ],
+   "note": ""
+  }
+ },
+ "sauge": {
+  "rust": {
+   "v": "−10 à −15 °C",
+   "src": [
+    "https://www.truffaut.com/sauge-officinale-ctr-1-litre-64553.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/sauge-officinale-ctr-1-litre-64553.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "50 cm",
+   "src": [
+    "https://www.truffaut.com/sauge-officinale-ctr-1-litre-64553.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, bien drainé, légèrement calcaire",
+   "src": [
+    "https://www.truffaut.com/sauge-officinale-varietes-plantation-entretien.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "légèrement calcaire",
+   "src": [
+    "https://www.truffaut.com/sauge-officinale-varietes-plantation-entretien.html",
+    "https://www.bricomarche.com/p/sauge-officinale/3211500006868"
+   ],
+   "note": ""
+  },
+  "sech": {
+   "v": "résiste à la sécheresse",
+   "src": [
+    "https://www.bricomarche.com/p/sauge-officinale/3211500006868"
+   ],
+   "note": "Fiche Vilmorin."
+  }
+ },
+ "origan": {
+  "rust": {
+   "v": "−15 °C",
+   "src": [
+    "https://www.futura-sciences.com/planete/definitions/plante-origan-17832/",
+    "https://gentiana.org/wp-content/uploads/Fiche-espece-Origan.pdf"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "sols pierreux et secs ; craint les terrains lourds et humides",
+   "src": [
+    "https://www.futura-sciences.com/planete/definitions/plante-origan-17832/"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "plutôt calcaire",
+   "src": [
+    "https://www.landi.ch/api/fr/catalog/71615/print/true"
+   ],
+   "note": ""
+  },
+  "semis": {
+   "v": "février-avril à 18-20 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/origan.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/origan-ctr-1-litre-113721.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à novembre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/culture-origan-marjolaine.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "50 cm",
+   "src": [
+    "https://www.truffaut.com/origan-commun-compact-ab-godet-9-cm-353602.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosage seulement par temps sec",
+   "src": [
+    "https://www.truffaut.com/origan-ctr-1-litre-113721.html"
+   ],
+   "note": ""
+  }
  }
 }
