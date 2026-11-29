@@ -4047,5 +4047,906 @@
    ],
    "note": ""
   }
+ },
+ "chou-fleur": {
+  "recolte": {
+   "v": "juin à novembre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-fleur.html",
+    "https://www.bricomarche.com/p/chou-fleur-merveille-de-toutes-saisons/3211500007407"
+   ],
+   "note": ""
+  },
+  "semis": {
+   "v": "janvier à mars sous abri ; mars-avril pour l'automne",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-fleur.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "redoute autant la sécheresse que l'excès d'eau",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-fleur.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "profond, frais, riche ; argileux",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-fleur.html",
+    "https://www.bricomarche.com/p/chou-fleur-merveille-de-toutes-saisons/3539829804492"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil ; mi-ombre légère en climat très chaud",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/chou-fleur.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "50 cm",
+   "src": [
+    "https://www.bricomarche.com/p/chou-fleur-merveille-de-toutes-saisons/3539829804492"
+   ],
+   "note": ""
+  }
+ },
+ "celeri-rave": {
+  "semis": {
+   "v": "février à avril",
+   "src": [
+    "https://jardiner-malin.fr/fiche/celeri-rave.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "repiquage en mai",
+   "src": [
+    "https://www.jardiner-malin.fr/recettes/www.jardiner-malin.fr/fiche/celeri.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "septembre à novembre",
+   "src": [
+    "https://jardiner-malin.fr/fiche/celeri-rave.html",
+    "https://www.jardiner-malin.fr/recettes/www.jardiner-malin.fr/fiche/celeri.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "40 à 80 cm",
+   "src": [
+    "https://jardiner-malin.fr/fiche/celeri-rave.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "très sensible au manque d'eau, 2 arrosages par semaine",
+   "src": [
+    "https://www.truffaut.com/celeri-plantation-culture-recolte.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "riche, profond, toujours frais",
+   "src": [
+    "https://www.jardiner-malin.fr/recettes/www.jardiner-malin.fr/fiche/celeri.html"
+   ],
+   "note": ""
+  }
+ },
+ "panais": {
+  "semis": {
+   "v": "mars à mai",
+   "src": [
+    "https://www.truffaut.com/panais-demi-long-de-guernesey-5-g.html",
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-legumes-racines-planter-automne-recoltes-jusqua-hiver-23462/"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "octobre à mars, reste en terre l'hiver",
+   "src": [
+    "https://www.truffaut.com/panais-demi-long-de-guernesey-5-g.html",
+    "https://www.jardiner-malin.fr/fiche/le-panais-au-potager.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "50 à 70 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/potager/panais.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "meuble et profond ; éviter les sols argileux ou compacts",
+   "src": [
+    "https://www.croq-kilos.com/actus/quand-et-comment-planter-du-panais",
+    "https://www.futura-sciences.com/planete/definitions/botanique-panais-7696/"
+   ],
+   "note": ""
+  },
+  "gout": {
+   "v": "chair légèrement sucrée, parfum doux et anisé",
+   "src": [
+    "https://www.truffaut.com/panais-demi-long-de-guernesey-5-g.html"
+   ],
+   "note": ""
+  },
+  "chal": {
+   "v": "en région chaude, semer en mars-avril pour éviter les fortes chaleurs",
+   "src": [
+    "https://www.truffaut.com/vilmorin-panais-de-guernesey-bio.html"
+   ],
+   "note": ""
+  }
+ },
+ "mais-doux": {
+  "semis": {
+   "v": "mai à juin",
+   "src": [
+    "https://www.greenweez.com/produit/graines-de-mais-doux-golden-bantam/1LASE0087"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "août à octobre",
+   "src": [
+    "https://www.greenweez.com/produit/graines-de-mais-doux-golden-bantam/1LASE0087"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "a besoin de beaucoup d'eau pour arriver à maturité",
+   "src": [
+    "https://www.greenweez.com/produit/graines-de-mais-doux-golden-bantam/1LASE0087"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "jusqu'à 2,50 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/mais-culture.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "très riche, profond et bien drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/mais-culture.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "planter en carré ou en plusieurs rangs pour la pollinisation",
+   "src": [
+    "https://www.truffaut.com/mais-doux-candice-pot-0-5l-1087716.html"
+   ],
+   "note": ""
+  }
+ },
+ "pasteque": {
+  "semis": {
+   "v": "février à mai ; en place à partir de mi-mai",
+   "src": [
+    "https://www.bricomarche.com/p/pasteque-sugar-baby-gondian/3182670011849",
+    "https://www.jardiner-malin.fr/fiche/pasteque.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juillet à septembre",
+   "src": [
+    "https://www.bricomarche.com/p/pasteque-sugar-baby-gondian/3182670011849",
+    "https://www.jardiner-malin.fr/fiche/pasteque.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "20 à 50 cm de haut",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/pasteque.html"
+   ],
+   "note": ""
+  },
+  "gout": {
+   "v": "petite pastèque ronde de 3 à 4 kg, chair rouge sucrée",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/pasteque.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "ne supporte pas le gel ; exigeante en chaleur",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/pasteque.html",
+    "https://www.hornbach.ch/projets/planter-des-melons/"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "riche, meuble, sableux",
+   "src": [
+    "https://www.jours-de-marche.fr/produits/pasteque.html"
+   ],
+   "note": ""
+  }
+ },
+ "artichaut": {
+  "rust": {
+   "v": "−5 °C à −10 °C selon la variété ; climat adapté si les gelées restent au-dessus de −8 °C",
+   "src": [
+    "https://www.truffaut.com/artichaut-vert-laon-ctr-1-litre-138161.html",
+    "https://www.jardiner-malin.fr/fiche/artichaut-oeilletons-division.html"
+   ],
+   "note": "Valeur retenue : −8 °C, avec protection du pied."
+  },
+  "plant": {
+   "v": "mars à mai",
+   "src": [
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-planter-artichaut-16858/"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/artichaut-bienfaits-vertus.html",
+    "https://www.truffaut.com/artichaut-camus-breton-ctr-2-5-litres-344280.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "1 à 1,5 m",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/artichaut-bienfaits-vertus.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "riche, bien drainé ; pourriture du talon en sol lourd",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/artichaut-bienfaits-vertus.html",
+    "https://www.jardiner-malin.fr/fiche/artichaut-oeilletons-division.html"
+   ],
+   "note": ""
+  }
+ },
+ "asperge": {
+  "plant": {
+   "v": "février à avril",
+   "src": [
+    "https://www.truffaut.com/asperge-argenteuil-10-griffes.html",
+    "https://www.jardiner-malin.fr/fiche/asperge.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "avril à juin, à partir de la 3e année",
+   "src": [
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-planter-griffe-asperge-18055/",
+    "https://www.truffaut.com/asperge-argenteuil-10-griffes.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, sableux, drainant même en profondeur",
+   "src": [
+    "https://www.reussir.fr/fruits-legumes/dossier-asperge-planter-sans-se-planter",
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-planter-griffe-asperge-18055/"
+   ],
+   "note": ""
+  },
+  "sech": {
+   "v": "ne craint pas la chaleur et la sécheresse",
+   "src": [
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-planter-griffe-asperge-18055/"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "80 à 140 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/asperge.html"
+   ],
+   "note": ""
+  }
+ },
+ "scarole": {
+  "semis": {
+   "v": "juin à août",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/scarole-frisee-automne-hiver.html",
+    "https://www.bricomarche.com/p/chicoree-scarole-cornet-de-bordeaux/3211500007131"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "septembre à janvier",
+   "src": [
+    "https://www.bricomarche.com/p/chicoree-scarole-cornet-de-bordeaux/3211500007131",
+    "https://www.bricomarche.com/p/chicoree-scarole-cornet-d-anjou/3539829804188"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "fin, frais et fertile",
+   "src": [
+    "https://www.bricomarche.com/p/chicoree-scarole-cornet-de-bordeaux/3211500007131"
+   ],
+   "note": "Fiche Vilmorin."
+  },
+  "taille": {
+   "v": "30 à 40 cm",
+   "src": [
+    "https://www.bricomarche.com/p/chicoree-scarole-blonde-a-coeur-plein-bio/3360899568270"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "blanchir 10 à 12 jours avant récolte",
+   "src": [
+    "https://www.bricomarche.com/p/chicoree-scarole-cornet-de-bordeaux/3211500007131"
+   ],
+   "note": ""
+  }
+ },
+ "oseille": {
+  "rust": {
+   "v": "−15 à −20 °C",
+   "src": [
+    "https://www.truffaut.com/oseille-verte-ctr-1-litre-64545.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, mi-ombre et ombre",
+   "src": [
+    "https://jardiner-malin.fr/fiche/oseille.html"
+   ],
+   "note": ""
+  },
+  "semis": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.futura-sciences.com/planete/definitions/plante-oseille-19476/"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/oseille-verte-ctr-1-litre-64545.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.futura-sciences.com/planete/definitions/plante-oseille-19476/"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "40 cm",
+   "src": [
+    "https://www.truffaut.com/oseille-verte-ctr-1-litre-64545.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "frais, riche en matière organique ; le manque d'eau accentue l'amertume",
+   "src": [
+    "https://www.truffaut.com/oseille-lot-de-2-godets.html",
+    "https://jardiner-malin.fr/fiche/oseille.html"
+   ],
+   "note": ""
+  }
+ },
+ "patate-douce": {
+  "plant": {
+   "v": "mai-juin, sol réchauffé",
+   "src": [
+    "https://www.truffaut.com/patate-douce-plantation-culture-recolte.html",
+    "https://www.futura-sciences.com/planete/definitions/botanique-patate-douce-19965/"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "septembre à novembre, avant les gelées",
+   "src": [
+    "https://www.truffaut.com/patate-douce-c-0-5l-386134.html",
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-demarrer-culture-patates-douces-18577/"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosages très réguliers, plus abondants avec la chaleur",
+   "src": [
+    "https://www.truffaut.com/patate-douce-c-0-5l-386134.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger ; éviter les sols trop argileux",
+   "src": [
+    "https://www.agrobio-bretagne.org/wp-content/uploads/2019/07/FICHE_TK_PATATE_DOUCE_WEB.pdf",
+    "https://www.reussir.fr/fruits-legumes/la-patate-douce-a-l-essai"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "20 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/patate-douce.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "gélive",
+   "src": [
+    "https://www.truffaut.com/patate-douce-plantation-culture-recolte.html"
+   ],
+   "note": ""
+  }
+ },
+ "fenouil": {
+  "semis": {
+   "v": "avril à juillet",
+   "src": [
+    "https://www.bricomarche.com/p/fenouil-doux-de-florence/3211500007520",
+    "https://www.croq-kilos.com/actus/quand-et-comment-planter-du-fenouil"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juillet à novembre, 3 mois après le semis",
+   "src": [
+    "https://www.truffaut.com/fenouil-doux-florence-en-sachet-726018.html",
+    "https://www.jardiner-malin.fr/fiche/culture-fenouil-semer-recolter.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "20 à 60 cm",
+   "src": [
+    "https://www.natureetdecouvertes.com/jardin/jardinage/semis-legumes/fenouil-zefa-fino-graines-bio-97586370"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "ordinaire à riche, léger et frais",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/culture-fenouil-semer-recolter.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "sensible au froid, qui provoque la montée en graines",
+   "src": [
+    "https://www.croq-kilos.com/actus/quand-et-comment-planter-du-fenouil"
+   ],
+   "note": ""
+  }
+ },
+ "coriandre": {
+  "semis": {
+   "v": "mars-juin et septembre-octobre",
+   "src": [
+    "https://www.croq-kilos.com/actus/quand-et-comment-planter-de-la-coriandre"
+   ],
+   "note": ""
+  },
+  "chal": {
+   "v": "monte en graines par chaleur excessive ou stress",
+   "src": [
+    "https://www.croq-kilos.com/actus/quand-et-comment-planter-de-la-coriandre",
+    "https://www.truffaut.com/coriandre-varietes-plantation-culture.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, mi-ombre",
+   "src": [
+    "https://www.bricomarche.com/p/coriandre/3182670203688"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.truffaut.com/graines-potageres-coriandre-petites-graines-bio-2-g-908191.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, fertile, bien drainé",
+   "src": [
+    "https://orgprints.org/id/eprint/52941/1/2022-04-fichebio-coriandre.pdf"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "n'aime pas être déplacée",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/coriandre-bienfaits-vertus.html"
+   ],
+   "note": ""
+  }
+ },
+ "estragon": {
+  "rust": {
+   "v": "−5 à −10 °C (estragon français) ; jusqu'à −15 °C selon d'autres fiches",
+   "src": [
+    "https://www.truffaut.com/estragon-ctr-1-litre-25072.html",
+    "https://www.truffaut.com/estragon-varietes-culture-plantation.html"
+   ],
+   "note": "Valeur prudente : −10 °C ; plus frileux que l'estragon de Russie."
+  },
+  "sol": {
+   "v": "léger, drainé ; pourrit en terre lourde l'hiver",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/estragon.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin ; septembre-octobre",
+   "src": [
+    "https://www.truffaut.com/estragon-ctr-1-litre-25072.html",
+    "https://www.truffaut.com/estragon-varietes-culture-plantation.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.truffaut.com/estragon-ctr-1-litre-25072.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "60 cm",
+   "src": [
+    "https://www.truffaut.com/estragon-ctr-1-litre-25072.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, supporte la mi-ombre",
+   "src": [
+    "https://www.truffaut.com/estragon-varietes-culture-plantation.html"
+   ],
+   "note": ""
+  }
+ },
+ "laurier-sauce": {
+  "rust": {
+   "v": "−10 °C en sol drainé ; −10 à −12 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/laurier-sauce.html",
+    "https://en.promessedefleurs.eu/shrubs/shrubs-by-variety/laurier-sauce.html"
+   ],
+   "note": ""
+  },
+  "sech": {
+   "v": "résiste bien à la sécheresse estivale",
+   "src": [
+    "https://en.promessedefleurs.eu/shrubs/shrubs-by-variety/laurier-sauce.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "5 à 10 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/laurier-sauce.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "tout type, bien drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/laurus-nobilis.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil à mi-ombre",
+   "src": [
+    "https://en.promessedefleurs.eu/shrubs/shrubs-by-variety/laurier-sauce.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "février à septembre",
+   "src": [
+    "https://www.truffaut.com/laurier-sauce-pot-de-1l.html"
+   ],
+   "note": ""
+  }
+ },
+ "verveine-citronnelle": {
+  "rust": {
+   "v": "0 à −5 °C ; supporte mal moins de −5 °C",
+   "src": [
+    "https://www.truffaut.com/verveine-citronnelle-ctr-1-litre-26567.html",
+    "https://www.futura-sciences.com/maison/actualites/jardin-plante-semaine-plante-aromatique-parfume-jardin-moindre-souffle-vent-136071/"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/verveine-citronnelle-ctr-1-litre-26567.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juin à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/verveine-citronnelle-bienfaits-plantation-entretien.html",
+    "https://www.truffaut.com/verveine-citronnelle-ctr-2-5-litres-320100.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "environ 1 m",
+   "src": [
+    "https://www.futura-sciences.com/maison/actualites/jardin-plante-semaine-plante-aromatique-parfume-jardin-moindre-souffle-vent-136071/"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, bien drainé, riche en humus",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/verveine-citronnelle-bienfaits-plantation-entretien.html"
+   ],
+   "note": ""
+  }
+ },
+ "sarriette": {
+  "rust": {
+   "v": "−15 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/aromatiques-mediterraneennes-sec.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "sableux, sec, non acide",
+   "src": [
+    "https://www.truffaut.com/sarriette-vivace-ctr-1-litre-64552.html",
+    "https://www.truffaut.com/sarriette-pot-de-1l.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "coteaux calcaires bien drainés",
+   "src": [
+    "https://luberon.fr/luberon/parc-naturel-regional/flore/annu+sarriette-vivace-du-luberon+2290.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/sarriette-vivace-ctr-1-litre-64552.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.truffaut.com/sarriette-vivace-ctr-1-litre-64552.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "30 cm",
+   "src": [
+    "https://www.truffaut.com/sarriette-vivace-ctr-1-litre-64552.html"
+   ],
+   "note": ""
+  }
+ },
+ "melisse": {
+  "rust": {
+   "v": "−20 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/melisse-insomnie-ete.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil à mi-ombre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/melisse.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "80 cm à 1 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/melisse.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "printemps ou début d'automne",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/melisse-insomnie-ete.html",
+    "https://www.truffaut.com/melisse-ctr-1-litre-28315.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.truffaut.com/melisse-ctr-1-litre-28315.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "se ressème, peut devenir envahissante",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/melisse.html",
+    "https://www.jardiner-malin.fr/sante/melisse-insomnie-ete.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "tout type, bien drainé, plutôt frais",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/melisse.html"
+   ],
+   "note": ""
+  }
+ },
+ "cerfeuil": {
+  "semis": {
+   "v": "mars à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cerfeuil-semis-recolte.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "avril à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cerfeuil-semis-recolte.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "mi-ombre et ombre ; soleil doux au printemps et à l'automne",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cerfeuil-semis-recolte.html"
+   ],
+   "note": ""
+  },
+  "chal": {
+   "v": "redoute chaleur et sécheresse",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cerfeuil-semis-recolte.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "40 à 60 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cerfeuil-semis-recolte.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, bien aéré, plutôt frais",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/cerfeuil-semis-recolte.html"
+   ],
+   "note": ""
+  }
+ },
+ "aneth": {
+  "semis": {
+   "v": "avril à juillet, en place",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/aneth-bienfaits-et-vertus.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "juin à septembre",
+   "src": [
+    "https://www.jardiner-malin.fr/sante/aneth-bienfaits-et-vertus.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "60 à 80 cm",
+   "src": [
+    "https://www.truffaut.com/aneth-ctr-1-litre-27168.html",
+    "https://www.bricomarche.com/p/aneth-officinal-gondian/3182670011429"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, bien drainé",
+   "src": [
+    "https://www.croq-kilos.com/actus/5-erreurs-a-eviter-quand-on-plante-de-laneth-dans-son-jardin"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "n'aime pas le repiquage",
+   "src": [
+    "https://www.truffaut.com/aneth-varietes-plantation-culture.html",
+    "https://www.jardiner-malin.fr/sante/aneth-bienfaits-et-vertus.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "aucun apport en pleine terre",
+   "src": [
+    "https://www.truffaut.com/aneth-varietes-plantation-culture.html"
+   ],
+   "note": ""
+  }
+ },
+ "ciboule": {
+  "rust": {
+   "v": "jusqu'à −10 °C environ",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboule-semis-culture-cive.html"
+   ],
+   "note": ""
+  },
+  "semis": {
+   "v": "février à juin",
+   "src": [
+    "https://www.bricomarche.com/p/ciboule-commune-rouge-vilmorin/3182670019500"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "mars à juin",
+   "src": [
+    "https://www.truffaut.com/ciboule-ctr-1-litre-27208.html"
+   ],
+   "note": ""
+  },
+  "recolte": {
+   "v": "mai à octobre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboule-semis-culture-cive.html",
+    "https://www.truffaut.com/ciboule-ctr-1-litre-27208.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "20 à 50 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboule-semis-culture-cive.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "léger, humifère, bien drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboule-semis-culture-cive.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "plein soleil de préférence, supporte la mi-ombre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/ciboule-semis-culture-cive.html"
+   ],
+   "note": ""
+  }
  }
 }
