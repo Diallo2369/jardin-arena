@@ -3555,5 +3555,497 @@
    ],
    "note": ""
   }
+ },
+ "rosier-pierre-de-ronsard": {
+  "rust": {
+   "v": "−15 à −20 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/rosier-pierre-de-ronsard.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil ou mi-ombre (4-5 h de soleil par jour)",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/rosier-pierre-de-ronsard.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "2 à 3 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/rosier-pierre-de-ronsard.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "avril à novembre, remontant",
+   "src": [
+    "https://www.truffaut.com/rosier-grimpant-pierre-ronsard-meiviolin-c5l-627914.html",
+    "https://www.truffaut.com/rosier-grimpant-pierre-ronsard-meiviolin-pot-5-litres-620030.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "automne et hiver, hors gel",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/rosier-pierre-de-ronsard.html"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosage régulier, au moins une fois par semaine par temps sec",
+   "src": [
+    "https://www.truffaut.com/rosier-grimpant-pierre-ronsard-meiviolin-pot-7-5l-505372.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "riche, frais, humifère, bien drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/rosier-pierre-de-ronsard.html",
+    "https://www.truffaut.com/rosier-grimpant-pierre-ronsard-meiviolin-pot-5-litres-620030.html"
+   ],
+   "note": ""
+  }
+ },
+ "tulipe": {
+  "rust": {
+   "v": "jusqu'à −15 °C en sol drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/tulipe-bulbe.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "octobre à décembre, hors gel",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/tulipe-plantation.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "mars à début mai",
+   "src": [
+    "https://www.futura-sciences.com/maison/questions-reponses/jardinage-jardin-cultiver-belles-tulipes-avant-ete-10115/"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "20 à 75 cm",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/tulipe-bulbe.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "bien drainé, plutôt léger ; peu à l'aise en sol argileux",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/tulipe-bulbe.html",
+    "https://www.lalibre.be/lifestyle/magazine/2021/10/10/tous-au-jardin-la-fete-des-bulbes-D7TIIK4GMRHM7AYY4W67UO5YZE/"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "bulbes qui pourrissent en sol mal drainé ; rongeurs",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/conserver-bouquet-tulipe-dans-un-vase.html",
+    "https://www.jardiner-malin.fr/fiche/tulipe-plantation.html"
+   ],
+   "note": ""
+  }
+ },
+ "clematite-jackmanii": {
+  "rust": {
+   "v": "jusqu'à −25 °C",
+   "src": [
+    "https://www.bricomarche.com/p/clematite-jackmanii-purpurea-zojapur-variete-re-c3l/3565421148405"
+   ],
+   "note": "Fiche Travers."
+  },
+  "taille": {
+   "v": "4 m",
+   "src": [
+    "https://www.truffaut.com/clematis-jackmanii-ctr-3-litres-374183.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "juin à septembre",
+   "src": [
+    "https://www.truffaut.com/clematis-jackmanii-tie-dye-pot-6l-827874.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "fertile, léger, frais mais très bien drainé ; argilo-limoneux",
+   "src": [
+    "https://www.truffaut.com/clematis-jackmanii-ctr-3-litres-374183.html",
+    "https://www.bricomarche.com/p/clematite-jackmanii-purpurea-zojapur-variete-re-c3l/3565421148405"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, mi-ombre ; pied ombragé",
+   "src": [
+    "https://www.truffaut.com/clematis-jackmanii-ctr-3-litres-374183.html",
+    "https://www.jardiner-malin.fr/fiche/clematite.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "automne ou printemps, hors gel",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/clematite.html"
+   ],
+   "note": ""
+  }
+ },
+ "lilas": {
+  "rust": {
+   "v": "jusqu'à −20 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/lilas.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "avril-mai",
+   "src": [
+    "https://www.truffaut.com/syringa-vulgaris-pot-5l-686556.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "3 à 4 m",
+   "src": [
+    "https://www.truffaut.com/syringa-vulgaris-pot-5l-686556.html",
+    "https://www.truffaut.com/syringa-vulgaris-40-60-cm-ctr-4-litres-1015016.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "sol normal, même calcaire",
+   "src": [
+    "https://www.truffaut.com/syringa-vulgaris-pot-5l-686556.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "novembre à mars",
+   "src": [
+    "https://www.truffaut.com/syringa-vulgaris-1-2-tige-sous-tete-110-cm-ctr-10-litres-26217.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "bien drainé, pH neutre à légèrement alcalin ; amender les sols très argileux",
+   "src": [
+    "https://espacepourlavie.ca/culture-des-lilas?lang=fr"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil à mi-ombre ; fleurit moins à l'ombre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/lilas.html",
+    "https://landi.ch/api/fr/catalog/69179/print/true"
+   ],
+   "note": ""
+  }
+ },
+ "glycine": {
+  "rust": {
+   "v": "−15 à −20 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/glycine-taille-entretien.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "avril à juin",
+   "src": [
+    "https://www.truffaut.com/wisteria-sinensis-175-200-cm-ctr-3-litres-54682.html",
+    "https://www.truffaut.com/wisteria-sinensis-pot-1-5-litres-523514.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "jusqu'à 10 m",
+   "src": [
+    "https://www.truffaut.com/wisteria-pot-18l-840813.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "peu calcaire ; chlorose en excès de calcaire",
+   "src": [
+    "https://www.truffaut.com/wisteria-sinensis-175-200-cm-ctr-3-litres-54682.html",
+    "https://www.jardiner-malin.fr/tag/glycine"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "sans excès de calcaire ou d'humidité, bien drainé",
+   "src": [
+    "https://www.truffaut.com/wisteria-pot-18l-840813.html",
+    "https://www.jardiner-malin.fr/fiche/glycine-taille-entretien.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "le gel pendant la floraison brûle les boutons floraux",
+   "src": [
+    "https://www.lalibre.be/lifestyle/magazine/2021/05/01/tout-ce-que-vous-avez-toujours-voulu-savoir-sur-la-glycine-ZDIKJFFTHBEZHHRYNAG2TRG5NM/"
+   ],
+   "note": ""
+  }
+ },
+ "jasmin-etoile": {
+  "rust": {
+   "v": "−10 °C (−10 à −12 °C en sol drainé et abrité)",
+   "src": [
+    "https://www.truffaut.com/trachelospermum-jasminoides-3l-523462.html",
+    "https://www.jardiner-malin.fr/fiche/trachelospermum-jasminoides.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil à mi-ombre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/trachelospermum-jasminoides.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "4 à 5 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/trachelospermum-jasminoides.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "juin à septembre",
+   "src": [
+    "https://www.truffaut.com/trachelospermum-jasminoides-10l-713320.html",
+    "https://www.truffaut.com/trachelospermum-jasminiodes-pot-1-5-litres-523513.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "neutre à légèrement acide",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/trachelospermum-jasminoides.html",
+    "https://www.truffaut.com/trachelospermum-jasminoides-3l-523462.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "souple, fertile, bien drainé",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/trachelospermum-jasminoides.html"
+   ],
+   "note": ""
+  }
+ },
+ "chevrefeuille": {
+  "rust": {
+   "v": "−15 °C ; < −23 °C selon les variétés",
+   "src": [
+    "https://www.greenweez.com/produit/chevrefeuille-serotina-godet-5-10-cm/8PLAN03F6",
+    "https://www.truffaut.com/lonicera-periclymenum-belgica-pot-de-1-5l-2l.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "humifère, frais, argilo-limoneux",
+   "src": [
+    "https://www.truffaut.com/lonicera-periclymenum-belgica-pot-de-1-5l-2l.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil, mi-ombre",
+   "src": [
+    "https://www.truffaut.com/lonicera-periclymenum-belgica-pot-de-1-5l-2l.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "juin à septembre",
+   "src": [
+    "https://www.truffaut.com/lonicera-periclymenum-belgica-pot-de-1-5l-2l.html",
+    "https://www.futura-sciences.com/planete/definitions/botanique-chevrefeuille-19982/"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "3 à 5 m",
+   "src": [
+    "https://www.truffaut.com/chevrefeuille-serotina-pot-de-1-5l-tuteur-bambou-30-60-cm.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "plus sensible à l'oïdium et aux pucerons s'il souffre",
+   "src": [
+    "https://www.truffaut.com/lonicera-scentsation-pot-5l-1102336.html"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "automne ou printemps",
+   "src": [
+    "https://www.truffaut.com/chevrefeuille-plantation-entretien.html"
+   ],
+   "note": ""
+  }
+ },
+ "photinia-red-robin": {
+  "rust": {
+   "v": "−12 à −15 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/photinia-arbuste.html",
+    "https://www.truffaut.com/photinia-varietes-plantation-entretien.html"
+   ],
+   "note": "Valeur prudente : −12 °C."
+  },
+  "sech": {
+   "v": "bien implanté, supporte la sécheresse estivale",
+   "src": [
+    "https://www.truffaut.com/photinia-varietes-plantation-entretien.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "2 à 3 m",
+   "src": [
+    "https://www.truffaut.com/photinia-varietes-plantation-entretien.html",
+    "https://www.greenweez.com/produit/photinia-red-robin-pot-de-5l-80-100-cm/8PLAN068P"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "avril-mai",
+   "src": [
+    "https://www.truffaut.com/photinia-red-robin-pot-10l-1114551.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "tout sol drainant, même un peu calcaire ; pas les terres très calcaires",
+   "src": [
+    "https://www.truffaut.com/photinia-varietes-plantation-entretien.html",
+    "https://www.jardiner-malin.fr/fiche/photinia-arbuste.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "feuillage qui peut griller en climat continental et montagnard",
+   "src": [
+    "https://www.truffaut.com/photinia-varietes-plantation-entretien.html"
+   ],
+   "note": ""
+  }
+ },
+ "laurier-rose": {
+  "rust": {
+   "v": "−8 °C (−4 à −10 °C selon la variété)",
+   "src": [
+    "https://www.truffaut.com/nerium-oleander-pot-15l-1083689.html",
+    "https://www.truffaut.com/nerium-oleander-tronc-fort-pot-d-26cm-1025311.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "juin à octobre",
+   "src": [
+    "https://www.truffaut.com/nerium-oleander-pot-15l-1083689.html"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "1 à 5 m",
+   "src": [
+    "https://www.truffaut.com/nerium-oleander-pot-3l-1083687.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "bien drainé ; plus sensible au froid en sol humide",
+   "src": [
+    "https://www.truffaut.com/nerium-oleander-tronc-fort-pot-d-26cm-1025311.html"
+   ],
+   "note": ""
+  },
+  "sensible": {
+   "v": "très toxique",
+   "src": [
+    "https://www.truffaut.com/nerium-oleander-tronc-fort-pot-d-26cm-1025311.html",
+    "https://espacepourlavie.ca/carnet-horticole/nerium"
+   ],
+   "note": ""
+  },
+  "eau": {
+   "v": "arrosage régulier l'été",
+   "src": [
+    "https://www.truffaut.com/nerium-oleander-pot-15l-1083689.html"
+   ],
+   "note": ""
+  }
+ },
+ "viorne-tin": {
+  "rust": {
+   "v": "−12 °C",
+   "src": [
+    "https://www.jardiner-malin.fr/boutique/laurier-tin-spirit-anvi-viburnum-tinus",
+    "https://www.jardiner-malin.fr/fiche/laurier-tin-lisarose-haie.html"
+   ],
+   "note": ""
+  },
+  "expo": {
+   "v": "soleil à ombre",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/laurier-tin.html",
+    "https://www.greenweez.com/produit/viorne-laurier-tin-pot-de-3l-40-60-cm/8PLAN04K0"
+   ],
+   "note": ""
+  },
+  "taille": {
+   "v": "2 à 3 m",
+   "src": [
+    "https://www.jardiner-malin.fr/fiche/laurier-tin.html"
+   ],
+   "note": ""
+  },
+  "flor": {
+   "v": "novembre à avril",
+   "src": [
+    "https://www.truffaut.com/viburnum-tinus-ctr-5-litres-125697.html"
+   ],
+   "note": ""
+  },
+  "calc": {
+   "v": "sol normal, même légèrement calcaire",
+   "src": [
+    "https://www.truffaut.com/viburnum-tinus-ctr-3-litres-26358.html",
+    "https://www.jardiner-malin.fr/fiche/laurier-tin.html"
+   ],
+   "note": ""
+  },
+  "sol": {
+   "v": "drainé ; calcaire, argileux, limoneux ou sableux",
+   "src": [
+    "https://www.jardiner-malin.fr/boutique/laurier-tin-spirit-anvi-viburnum-tinus"
+   ],
+   "note": ""
+  },
+  "plant": {
+   "v": "novembre à mars",
+   "src": [
+    "https://www.truffaut.com/viburnum-tinus-spirit-ctr-3-litres-254331.html"
+   ],
+   "note": ""
+  }
  }
 }
