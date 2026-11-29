@@ -880,7 +880,7 @@ function estPhrase(v){
   const ks=[...new Set(v.R.filter(r=>r[0]===v.lvl&&r[3]).map(r=>r[2]))].filter(k=>TRAIT[k]);
   if(!ks.length)return "";
   const t=ks.map((k,i)=>i?TRAIT[k].toLowerCase():TRAIT[k]).join(ks.length>2?", ":" et ");
-  return `À vérifier : ${t.charAt(0).toLowerCase()+t.slice(1)} ${ks.length>1?"sont nos estimations":"est notre estimation"}, nous ne ${ks.length>1?"les":"l'"}avons pas encore vérifié${ks.length>1?"es":"e"}. Les chiffres de climat, eux, viennent de Météo-France.`;
+  return `À vérifier : ${t.charAt(0).toLowerCase()+t.slice(1)} ${ks.length>1?"sont nos estimations":"est notre estimation"}, nous ne ${ks.length>1?"les ":"l'"}avons pas encore vérifié${ks.length>1?"es":"e"}. Les chiffres de climat, eux, viennent de Météo-France.`;
 }
 const ARBRE_GREFFE=p=>p.cat==="fruitier"&&["Pommier","Poirier","Cerisier","Abricotier","Pêcher","Prunier","Amandier","Plaqueminier (kaki)","Cognassier","Nectarinier","Néflier","Mirabellier","Brugnonier"].some(n=>p.nom.startsWith(n.split(" (")[0]));
 function pagePlante(p,modal){
