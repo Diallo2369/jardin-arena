@@ -502,7 +502,11 @@ function verdict(p){
   R.forEach(r=>{r[3]=estime(p,r[2]);});
   const det=R.filter(r=>r[0]===lvl&&lvl!=="ok"), nEst=det.filter(r=>r[3]).length;
   const est=lvl==="ok"?null:(nEst===det.length?"total":nEst?"partiel":null);
-  return {lvl,R,est};
+  // « Très adapté » : aucun point à surveiller. Les infos purement descriptives (date de plantation des
+  // plantes gélives, couleur des hortensias, pied mâle, arrosage normal du potager) ne comptent pas.
+  const descr=r=>/^Gèle à 0 °C|^Fleurs bleues|^Terre calcaire : fleurs roses|^Pied mâle|^Arrosage régulier l'été/.test(r[1]);
+  const conseil=lvl==="ok"?R.find(r=>r[0]==="info"&&!descr(r)):null, top=lvl==="ok"&&!conseil;
+  return {lvl,R,est,top,conseil};
 }
 const CATS={fruitier:"Arbres et petits fruits",legume:"Légumes",aromatique:"Aromatiques",ornement:"Arbres et arbustes d'ornement"};
 const POLL={inconnu:"À vérifier",autofertile:"Autofertile",partiel:"Partiellement autofertile",autosterile:"Autostérile : pollinisateur indispensable",male:"Pied mâle (pollinisateur)",insectes:"Pollinisée par les insectes",sans:"Sans objet"};
@@ -512,7 +516,9 @@ const byId=id=>P.find(p=>p.id===id);
 
 /* ===================== PRÉSENTATION ===================== */
 const CATL={fruitier:"Fruitiers",legume:"Légumes",aromatique:"Aromatiques",ornement:"Arbres et fleurs"};
-const VL={ok:"Bon choix",warn:"Avec précautions",bad:"À éviter ici"};
+const VL={top:"Très adapté",ok:"Adapté",warn:"Possible",bad:"À éviter"};
+const vLab=v=>VL[v.lvl==="ok"&&v.top?"top":v.lvl];
+const vue=v=>v.lvl==="ok"&&v.top?"top":v.lvl;
 const ICO={
  fruitier:`<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 9c-2-3-5-3-7-2-4 2-4 8-2 12 2 5 5 8 9 6 4 2 7-1 9-6 2-4 2-10-2-12-2-1-5-1-7 2z" fill="#ef6b4a"/><path d="M11 12c-1 2-1 4 0 6" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M16 9c0-3 1-5 3-6" stroke="#6b4a2b" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M17 6c2-3 6-3 7-1-2 2-5 2-7 1z" fill="#4c9a62"/></svg>`,
  legume:`<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="18" r="10" fill="#e5533a"/><path d="M11 15c0-2 1-3 3-4" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M16 8l2 3 4-1-3 3 3 2-4 0-2 3-1-3-4 0 3-2-3-3 4 1z" fill="#3f8a55"/></svg>`,
@@ -654,7 +660,7 @@ function pageAccueil(){
   <section class="blk soft"><div class="wrap">
     <h2>Trois réponses, pour votre jardin</h2>
     <div class="promises">
-      <div class="promise"><div class="ic" style="background:#fde6dc">${ICO.fruitier}</div><h3>Ce qui va pousser</h3><p>Les bons choix d'abord, puis ceux qui demandent des précautions. Ce qui ne réussira pas est mis de côté.</p></div>
+      <div class="promise"><div class="ic" style="background:#fde6dc">${ICO.fruitier}</div><h3>Ce qui va pousser</h3><p>Les plantes très adaptées d'abord, puis les adaptées et celles qui demandent une précaution. Ce qui ne réussira pas est mis de côté.</p></div>
       <div class="promise"><div class="ic" style="background:#e3f0da">${ICO.legume}</div><h3>Quand planter</h3><p>Le calendrier de chez vous, pas une moyenne nationale : les tomates se plantent plus tôt à Toulouse qu'à Lille.</p></div>
       <div class="promise"><div class="ic" style="background:#fbefcf">${ICO.ornement}</div><h3>Pourquoi</h3><p>Chaque conseil s'appuie sur 30 ans de relevés Météo-France et sur les cartes officielles des sols.</p></div>
     </div>
@@ -720,7 +726,7 @@ function carte(p,v){
     ${miniCal(p)}
     <span class="when">${q?`<span><i class="lg pl"></i>Planter <b>${q}</b></span>`:sem?`<span><i class="lg pl"></i>Semer <b>${sem}</b></span>`:""}${rec?`<span><i class="lg rc"></i>Récolte <b>${rec}</b></span>`:""}</span>
     ${p.gout&&p.gout!=="—"&&p.cat!=="ornement"?`<span class="taste">${p.gout}</span>`:""}
-    ${issue?`<span class="${v.lvl==="warn"?"tip-w":"tip-b"}">${issue[1]}</span>`:""}</a>`;
+    ${issue?`<span class="${v.lvl==="warn"?"tip-w":"tip-b"}">${issue[1]}</span>`:""}${v.conseil?`<span class="tip-i">${v.conseil[1].replace(" : voir plus bas.",", à planter à proximité.")}</span>`:""}</a>`;
 }
 const FILTRE={cat:"tout",vue:null,rare:false,q:"",terre:false}; W.EXP=new Set();
 const CATORD=["fruitier","legume","aromatique","ornement"];
@@ -738,8 +744,8 @@ function section(arr,lvl,titre,sous){
 }
 function listeHTML(){
   const sel=filtrer(), V=FILTRE.vue;
-  const ok=V==="warn"?[]:sel.filter(x=>x.v.lvl==="ok"), warn=V==="ok"?[]:sel.filter(x=>x.v.lvl==="warn"), bad=V?[]:sel.filter(x=>x.v.lvl==="bad");
-  const html=section(ok,"ok","Bons choix","Ils réussissent bien ici, sans soin particulier.")+section(warn,"warn","Possibles, avec une précaution","Ça peut marcher : la précaution est indiquée sur chaque plante.")+
+  const top=V&&V!=="top"?[]:sel.filter(x=>vue(x.v)==="top"), okA=V&&V!=="ok"?[]:sel.filter(x=>vue(x.v)==="ok"), ok=[...top,...okA], warn=V&&V!=="warn"?[]:sel.filter(x=>x.v.lvl==="warn"), bad=V?[]:sel.filter(x=>x.v.lvl==="bad");
+  const html=section(top,"top","Très adaptés","Ils réussissent ici sans rien de particulier à prévoir.")+section(okA,"ok","Adaptés","Ils réussissent bien ici ; un petit conseil est indiqué sur chaque plante.")+section(warn,"warn","Possibles, avec une précaution","Ça peut marcher : la précaution est indiquée sur chaque plante.")+
     (!ok.length&&!warn.length&&bad.length?`<div class="empty">Aucune plante ne convient avec ces critères. ${filtresActifs()?`<button class="linkbtn" onclick="resetF()">Effacer les filtres</button>`:""}</div>`:"")+
     (bad.length?`<details class="fold"${!ok.length&&!warn.length?" open":""}><summary>À éviter dans votre jardin (${bad.length})</summary><div class="in">${SSR?`<ul class="plite">${bad.map(ligneLite).join("")}</ul>`:`<div class="plist">${bad.map(x=>carte(x.p,x.v)).join("")}</div>`}</div></details>`:"");
   return {html:html||`<div class="empty">Aucune plante ne correspond. <button class="linkbtn" onclick="resetF()">Effacer les filtres</button></div>`, n:ok.length+warn.length+bad.length};
@@ -762,7 +768,7 @@ function majListe(scroll){
   const bar=$("#fbar-ctrl"); const f=document.activeElement&&document.activeElement.id==="fq"; const pos=f?$("#fq").selectionStart:null;
   bar.innerHTML=barreHTML(); if(f){const i=$("#fq");i.focus();i.setSelectionRange(pos,pos);}
   $("#fcount").textContent=r.n+(r.n>1?" plantes":" plante");
-  const all=filtrer().map(x=>x.v.lvl); $("#n-ok").textContent=all.filter(l=>l==="ok").length; $("#n-warn").textContent=all.filter(l=>l==="warn").length;   // compteurs = plantes affichées (type, rares, recherche, jardin)
+  const all=filtrer().map(x=>vue(x.v)); $("#n-top").textContent=all.filter(l=>l==="top").length; $("#n-ok").textContent=all.filter(l=>l==="ok").length; $("#n-warn").textContent=all.filter(l=>l==="warn").length;   // compteurs = plantes affichées (type, rares, recherche, jardin)
   document.querySelectorAll(".cnt").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v==="rare"?FILTRE.rare:FILTRE.vue===b.dataset.v));
   if(scroll)setTimeout(()=>goTo("plantes"),30);
 }
@@ -785,7 +791,7 @@ function resumeClimat(c){
   const terre=c.sols?` La terre est ${c.sols.resume}, d'après la carte des sols INRAE : dans votre jardin, elle peut être différente, surtout si elle a été rapportée.`:"";
   return `Un hiver ${hiver}, des étés ${ete}${sec} (${C.pluieEte} mm de pluie de juin à août)${sol}${terre}`; }
 function pageCommune(c){
-  const all=filtrer().map(x=>x.v.lvl), nOk=all.filter(l=>l==="ok").length, nW=all.filter(l=>l==="warn").length;
+  const all=filtrer().map(x=>vue(x.v)), nTop=all.filter(l=>l==="top").length, nOk=all.filter(l=>l==="ok").length, nW=all.filter(l=>l==="warn").length;
   const ce=P.filter(p=>((p.plant||[]).includes(MOIS_COURANT)||(p.semis||[]).includes(MOIS_COURANT))&&verdict(p).lvl!=="bad");
   
   return `<div class="wrap"><p class="crumb"><a href="#accueil">Accueil</a> › ${c.dep} › ${c.nom}</p></div>
@@ -793,7 +799,8 @@ function pageCommune(c){
     <h1>Que planter à ${c.nom} ?</h1>
     <p class="lead">Les plantes qui réussiront dans votre jardin, d'après le climat et le sol de la commune.</p>
     <div class="count">
-      <button class="cnt ok" data-v="ok" onclick="setVue('ok')"><b id="n-ok">${nOk}</b><span><strong>bons choix</strong><small>sans soin particulier</small></span></button>
+      <button class="cnt ok" data-v="top" onclick="setVue('top')"><b id="n-top">${nTop}</b><span><strong>très adaptés</strong><small>rien à prévoir</small></span></button>
+      <button class="cnt ok" data-v="ok" onclick="setVue('ok')"><b id="n-ok">${nOk}</b><span><strong>adaptés</strong><small>avec un petit conseil</small></span></button>
       <button class="cnt warn" data-v="warn" onclick="setVue('warn')"><b id="n-warn">${nW}</b><span><strong>possibles</strong><small>avec une précaution</small></span></button>
     </div>
     <p class="soilline"><span class="sunico" style="background:#a8714a"></span>${argNiveau(c)?"Sol "+argNiveau(c):"Sol"}${c.sols?", "+c.sols.resume.replace(/ \((terreforts|boulbènes)\)/g,""):""} · <a href="#actu-connaitre-sa-terre">connaître votre terre</a></p>
@@ -888,7 +895,7 @@ function pagePlante(p,modal){
   const v=verdict(p), c=COM, pol=p.pollin||{type:"sans",avec:[]};
   const parts=pol.avec.map(id=>byId(id)||id);
   const pchip=q=>typeof q==="string"?`<span class="partner"><span class="av fruitier">${ICO.fruitier}</span>${q}</span>`:`<a class="partner" href="#plante-${q.id}">${av(q)}${nomComplet(q)}</a>`;
-  const ou=(ANS.expo||aSol())?"dans votre jardin":c?`à ${c.nom}`:""; const headline={ok:`Bon choix ${ou}`,warn:`Possible ${ou}, avec une précaution`,bad:`À éviter ${ou}`}[v.lvl];
+  const ou=(ANS.expo||aSol())?"dans votre jardin":c?`à ${c.nom}`:""; const headline={top:`Très adapté ${ou}`,ok:`Adapté ${ou}`,warn:`Possible ${ou}, avec une précaution`,bad:`À éviter ${ou}`}[vue(v)];
   const first=v.R.find(r=>r[0]===v.lvl&&v.lvl!=="ok");
   const keys=[["Ensoleillement",p.expo.map(e=>e==="soleil"?"Soleil":e==="mi-ombre"?"Mi-ombre":"Ombre").join(", ")],["Planter",quandPlanter(p)||(p.semis&&p.semis.length?"Semer "+moisRange(p.semis):"—")],["Récolte",p.recolte&&p.recolte.length?moisRange(p.recolte):"—"],["Taille adulte",p.taille.split(/, (?=\d)|;/)[0]]];
   const spec=[["Port",p.port],["Taille adulte",p.taille],p.florGroupe&&p.florGroupe!=="—"?["Floraison",p.florGroupe]:null,["Froid supporté",p.tendre?"Gèle à 0 °C":nf(p.rust??p.rustL)+" °C"],["Sécheresse",["","Résiste peu","Résiste moyennement","Résiste bien"][p.sech]],["Chaleur",["","La craint","Moyenne","La supporte bien"][p.chal]],["Sol argileux",["Craint l'humidité","Avec un bon drainage","Bien"][p.argile]],p.froid?["Besoin de froid l'hiver",p.froid[0].toUpperCase()+p.froid.slice(1)]:null,p.gout&&p.gout!=="—"?["Description",p.gout]:null,p.usage?["Usage",p.usage]:null,p.cons&&p.cons!=="—"?["Conservation",p.cons]:null,p.eau?["Arrosage",p.eau]:null,p.sensible&&p.sensible!=="—"?["Points faibles",p.sensible]:null].filter(Boolean);
@@ -930,12 +937,11 @@ function pageFruitiers(){
   const n=g=>F.filter(p=>PGROUP(p)===g).length;
   const sel=F.filter(p=>PF.cat==="tout"||(PF.cat==="rare"?p.rare:PGROUP(p)===PF.cat));
   const species=[...new Set(sel.map(p=>p.nom))];
-  const vlab={ok:"Bon choix",warn:"Avec précaution",bad:"À éviter"};
   const row=p=>{const v=verdict(p);const partners=p.pollin.avec.map(id=>byId(id)?`<a class="partner sm" href="#plante-${id}">${av(byId(id))}${byId(id).variete}</a>`:`<span class="partner sm">${av(p)}${id}</span>`).join("");
     return `<div class="frow">
       <a class="fname" href="#plante-${p.id}"><span class="fv">‘${p.variete}’${p.rare?` <span class="flag pf-rare" style="vertical-align:middle">★ ${p.rare}</span>`:""}</span><span class="fsub">${p.flor.length?"Fleurit "+moisRange(p.flor):"Floraison discrète"}${p.recolte.length?" · Récolte "+moisRange(p.recolte):""}</span></a>
       <div class="fpoll">${pollFlag(p)}${partners?`<div class="fwith"><span>Avec :</span>${partners}</div>`:""}</div>
-      ${COM?`<span class="tag t-${v.lvl} fverd">${vlab[v.lvl]} à ${COM.nom}</span>`:""}</div>`;};
+      ${COM?`<span class="tag t-${v.lvl} fverd">${vLab(v)} à ${COM.nom}</span>`:""}</div>`;};
   const chip=(k,t,c,cls)=>`<button class="fchip ${cls||""}" aria-pressed="${PF.cat===k}" onclick="setPF('${k}')">${t}<span>${c}</span></button>`;
   return `<section class="blk tight"><div class="wrap fade" style="max-width:1000px">
     <p class="kicker">Pollinisation</p><h1>Faut-il un pollinisateur à mon arbre fruitier ?</h1>
@@ -1133,9 +1139,9 @@ function pageAPropos(){
      <div class="src"><span class="flag pf-mid">Sol</span><h3>Cartes des sols</h3><p>Carte officielle d'exposition au retrait-gonflement des argiles (2026), la même qu'Argile Arena, et carte des sols de France (INRAE) pour la tendance calcaire ou acide.</p></div>
      <div class="src"><span class="flag pf-no">Plantes</span><h3>Catalogue Jardin Arena</h3><p>Rusticité, floraison, pollinisation, description des fruits : chaque valeur est vérifiée auprès de plusieurs sources (instituts de recherche, conservatoires, pépiniéristes). Quand une valeur reste estimée, le conseil le signale.</p></div>
    </div>
-   <h2>Comment on décide qu'une plante est un bon choix</h2>
+   <h2>Comment on décide si une plante est adaptée</h2>
    <p><strong>Froid</strong> : nombre d'hivers où il a fait plus froid que ce que la plante supporte. <strong>Gel des fleurs</strong> : nombre d'années avec une gelée de −2 °C ou moins après le début de la floraison (10 % des années : précaution ; 30 % : à éviter). <strong>Chaleur et sécheresse</strong> : jours à 30 °C ou plus, pluie de juin à août. <strong>Sol</strong> : la carte officielle, connue dès que vous tapez votre commune. <strong>Ensoleillement</strong> : votre réponse, la seule chose que nous ne pouvons pas deviner.</p>
-   <p>Le point le plus défavorable l'emporte. C'est une indication, pas une garantie : un mur au sud, un creux ou l'arrosage changent beaucoup les choses.</p>
+   <p>Quatre réponses : <strong>très adapté</strong> (rien à prévoir), <strong>adapté</strong> (un petit conseil d'entretien, par exemple un pollinisateur ou une terre à surveiller), <strong>possible</strong> (avec une précaution contre le froid, la chaleur ou le sol) et <strong>à éviter</strong>. Le point le plus défavorable l'emporte. C'est une indication, pas une garantie : un mur au sud, un creux ou l'arrosage changent beaucoup les choses.</p>
    <h2>Nos engagements</h2>
    <ul class="engs"><li>Aucun classement payé : une plante est conseillée parce qu'elle convient, jamais parce qu'un vendeur paie.</li><li>Aucune inscription pour consulter les conseils.</li><li>Chaque chiffre a une source, et nous signalons ce que les données ne permettent pas de dire.</li><li>Une erreur ? Écrivez-nous, nous corrigeons sous quelques jours.</li></ul>
    <h2>Les sites Arena</h2>
@@ -1377,7 +1383,7 @@ function metaFor(h){ let m; const T=" | Jardin Arena";
   if(h==="fruitiers") return {title:"Faut-il un pollinisateur à mon arbre fruitier ?"+T,desc:"Autofertile ou pas : variété par variété, faut-il planter un deuxième arbre, et lequel."};
   if(h==="guides") return {title:"Guides pour réussir vos plantations"+T,desc:"Guides pratiques et chiffrés : gel des fleurs, chaleur, formes d'arbres, connaître sa terre."};
   if((m=h.match(/^actu-(.+)$/))){const a=ACTUS.find(x=>x.slug===m[1]);return {title:a.title.replace(/<[^>]+>/g,"")+T,desc:a.lead.replace(/<[^>]+>/g,"").slice(0,155)};}
-  if(h==="a-propos") return {title:"À propos de Jardin Arena"+T,desc:"D'où viennent les données et comment nous décidons qu'une plante est un bon choix."};
+  if(h==="a-propos") return {title:"À propos de Jardin Arena"+T,desc:"D'où viennent les données et comment nous décidons si une plante est adaptée."};
   if(h==="a-cote") return {title:"Que planter à côté de… ? Associations au potager"+T,desc:"Les bons voisins et les mauvais voisins des légumes du potager : tomates, poireaux, carottes, oignons, courgettes, haricots…"};
   if((m=h.match(/^a-cote-(.+)$/))){const a=ASSOC[m[1]];return {title:`Que planter à côté ${a.lbl} ? Associations au potager`+T,desc:`Les bons voisins ${a.lbl} au potager, et les plantes à tenir à distance.`};}
   if(h==="mentions-legales") return {title:"Mentions légales"+T,desc:"Éditeur, hébergeur, sources des données et crédits des photos de Jardin Arena."};
