@@ -1,0 +1,23 @@
+name: Photos Wikimedia
+# Ne publie rien : télécharge les photos sur la branche « photos » et les y enregistre.
+on:
+  push:
+    branches: [photos]
+permissions:
+  contents: write
+jobs:
+  photos:
+    if: "!contains(github.event.head_commit.message, '[photos]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: node scripts/photos/fetch.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/photos
+          git diff --cached --quiet || git commit -m "Photos téléchargées depuis Wikimedia Commons [photos]"
+          git push
