@@ -64,7 +64,6 @@ function fillFiche(p) {
   ficheId = p.id;
   dlgTags.innerHTML = `<span class="dtag">${CATL[p.cat]}</span><span class="dtag">${shortPort(p)}</span>`;
   dlgBody.innerHTML = fixLinks(pagePlante(p, true)); dlgBody.scrollTop = 0;
-  $("#fiche-full").href = url("plante-" + p.id);
 }
 function openFiche(p) {
   const wasOpen = dlg.open; fillFiche(p);
@@ -89,7 +88,6 @@ W.closeFiche = () => { if (history.state && history.state.fiche) history.back();
 addEventListener("popstate", () => { const id = idFromPath(location.pathname); if (id.startsWith("plante-") && byId(id.slice(7))) openFiche(byId(id.slice(7))); else closeFiche(); });
 dlg.addEventListener("cancel", e => { e.preventDefault(); W.closeFiche(); });
 dlg.addEventListener("click", e => { if (e.target === dlg) W.closeFiche(); });
-$("#fiche-full").addEventListener("click", () => { history.replaceState(null, ""); });
 
 // Infobulles des graphiques
 const tip = $("#tip");
