@@ -451,7 +451,7 @@ function verdict(p){
   // Gel des fleurs
   K="florDoy";
   if(p.florDoy){ const n=YEARS.filter(y=>leapNorm(y[0],GEL2[y[0]])>=p.florDoy).length, pct=Math.round(100*n/C.n);
-    if(pct>=30) R.push(["bad",`Floraison ${p.florGroupe} (vers ${fmtDoy(p.florDoy)}) : il a encore gelé à −2 °C ou moins après cette date ${n} années sur ${C.n}. Risque de perdre la récolte.`]);
+    if(pct>=30) R.push(["bad",`Floraison ${!p.florGroupe||p.florGroupe==="—"?`vers le ${fmtDoy(p.florDoy)}`:/vers/.test(p.florGroupe)?p.florGroupe:`${p.florGroupe} (vers le ${fmtDoy(p.florDoy)})`} : il a encore gelé à −2 °C ou moins après cette date ${n} années sur ${C.n}. Risque de perdre la récolte.`]);
     else if(pct>=10) R.push(["warn",`Gel à −2 °C ou moins pendant la floraison ${n} années sur ${C.n} : choisissez un coin abrité, loin des creux où l'air froid stagne.`]);
     else R.push(["ok",`Floraison à l'abri des gelées tardives (gel à −2 °C ou moins après le début de la floraison ${n} année${n>1?"s":""} sur ${C.n}).`]); }
   // Chaleur
@@ -715,6 +715,29 @@ function miniCal(p){
   return `<span class="mcal" aria-hidden="true">${MOISC.map((m,i)=>{const n=i+1,a=pl.has(n),r=rc.has(n);return `<span class="mc${a?" pl":""}${r?" rc":""}${n===MOIS_COURANT?" now":""}"><i></i><em>${m}</em></span>`}).join("")}</span>`;
 }
 const POLLS={inconnu:["pf-mid","Pollinisation ?"],autofertile:["pf-ok","Autofertile"],partiel:["pf-mid","Partiellement autofertile"],autosterile:["pf-no","Pollinisateur requis"],male:["pf-no","Pied mâle"]};
+// Version courte d'un conseil, pour les cartes : seulement ce qu'il faut faire (le détail chiffré reste sur la fiche).
+const COURT=[
+ [/^Le froid est descendu sous .*: protégez la plante jeune ou en pot\.$/,()=>"Hivers parfois trop froids : protégez-la jeune ou en pot."],
+ [/^Le froid descend sous .*trop froid ici en pleine terre\. Possible en grand pot.*$/,()=>"Trop froid en pleine terre : en grand pot, rentré l'hiver."],
+ [/^Le froid descend sous .*trop froid ici\.$/,()=>"Hivers trop froids ici."],
+ [/^Ses fruits, mûrs en hiver, gèlent .*Protégez-le d'un voile.*$/,()=>"Fruits sensibles au gel : voile d'hivernage, ou culture en pot."],
+ [/^Ses fruits, mûrs en hiver, gèlent .*un voile d'hivernage les protège\.$/,()=>"Fruits sensibles au gel : prévoyez un voile d'hivernage."],
+ [/^Floraison .*Risque de perdre la récolte\.$/,()=>"Gelées fréquentes en fleurs : récolte souvent perdue."],
+ [/^Gel à −2 °C ou moins pendant la floraison .*$/,()=>"Gel possible en fleurs : choisissez un coin abrité, loin des creux."],
+ [/^Craint la chaleur : .*Cultivez-la au printemps.*$/,()=>"Craint la chaleur : au printemps et à l'automne, ou à mi-ombre."],
+ [/^Craint la chaleur : .*Plantez-la à l'abri.*$/,()=>"Craint la chaleur : à l'abri du soleil de l'après-midi."],
+ [/^Arrosage régulier l'été : .*$/,()=>"Arrosage régulier l'été."],
+ [/^.* : cette plante craint l'eau stagnante\..*$/,()=>"Craint l'eau stagnante : plantez en butte, ajoutez gravier et sable."],
+ [/^Terre légère qui sèche vite.*$/,()=>"Arrosez souvent l'été et paillez le pied."],
+ [/^Votre terre est calcaire : il lui faut une terre acide.*$/,()=>"Terre trop calcaire : seulement en bac de terre de bruyère."],
+ [/^Il lui faut une terre acide .*$/,()=>"Terre acide indispensable : vérifiez la vôtre, ou bac de terre de bruyère."],
+ [/^(Terre calcaire : risque de feuilles|Craint les terres calcaires).*$/,()=>"Craint le calcaire : préférez une terre neutre ou acide."],
+ [/^Classé espèce exotique envahissante.*$/,()=>"Espèce envahissante : préférez par exemple la lavande."],
+ [/^A besoin d'un pollinisateur.*$/,()=>"Plantez un pollinisateur à proximité."],
+ [/^Sol argileux : plantez à au moins ([\d,]+) m de la maison.*$/,m=>`Sol argileux : à au moins ${m[1]} m de la maison.`],
+ [/^Besoin de froid en hiver élevé.*$/,()=>"Besoin de froid en hiver : à surveiller si les hivers s'adoucissent."],
+];
+const court=t=>{for(const [re,f] of COURT){const m=t.match(re);if(m)return f(m);}return t;};
 function carte(p,v){
   const issue=v.R.find(r=>r[0]===v.lvl&&v.lvl!=="ok");
   const q=quandPlanter(p), sem=!q&&p.semis&&p.semis.length?moisRange(p.semis):"";
@@ -726,7 +749,7 @@ function carte(p,v){
     ${miniCal(p)}
     <span class="when">${q?`<span><i class="lg pl"></i>Planter <b>${q}</b></span>`:sem?`<span><i class="lg pl"></i>Semer <b>${sem}</b></span>`:""}${rec?`<span><i class="lg rc"></i>Récolte <b>${rec}</b></span>`:""}</span>
     ${p.gout&&p.gout!=="—"&&p.cat!=="ornement"?`<span class="taste">${p.gout}</span>`:""}
-    ${issue?`<span class="${v.lvl==="warn"?"tip-w":"tip-b"}">${issue[1]}</span>`:""}${v.conseil?`<span class="tip-i">${v.conseil[1].replace(" : voir plus bas.",", à planter à proximité.")}</span>`:""}</a>`;
+    ${issue?`<span class="${v.lvl==="warn"?"tip-w":"tip-b"}" title="${issue[1].replace(/"/g,"&quot;")}">${court(issue[1])}</span>`:""}${v.conseil?`<span class="tip-i" title="${v.conseil[1].replace(/"/g,"&quot;")}">${court(v.conseil[1])}</span>`:""}</a>`;
 }
 const FILTRE={cat:"tout",vue:null,rare:false,q:"",terre:false}; W.EXP=new Set();
 const CATORD=["fruitier","legume","aromatique","ornement"];
@@ -1392,4 +1415,4 @@ function metaFor(h){ let m; const T=" | Jardin Arena";
 // Pages sans commune (la liste des communes vient des données, côté construction)
 function pagesGenerales(){ return ["accueil","fruitiers","guides","a-propos","mentions-legales","confidentialite","a-cote",...Object.keys(ASSOC).map(k=>"a-cote-"+k),...P.map(p=>"plante-"+p.id),...ACTUS.map(a=>"actu-"+a.slug)]; }
 function pagesCommune(c){ const ids=["commune-"+c.slug]; if(extra(c)){ MOIS.forEach(x=>ids.push(`que-planter-en-${norm(x)}-${c.slug}`)); Object.keys(ESPECES).forEach(k=>ids.push(`quand-planter-${k}-${c.slug}`)); } return ids; }
-export { verdict, setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
+export { verdict, court, setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
