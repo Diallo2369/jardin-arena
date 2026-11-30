@@ -727,6 +727,8 @@ const COURT=[
  [/^Craint la chaleur : .*Cultivez-la au printemps.*$/,()=>"Craint la chaleur : au printemps et à l'automne, ou à mi-ombre."],
  [/^Craint la chaleur : .*Plantez-la à l'abri.*$/,()=>"Craint la chaleur : à l'abri du soleil de l'après-midi."],
  [/^Arrosage régulier l'été : .*$/,()=>"Arrosage régulier l'été."],
+ [/^Gèle à 0 °C : plantez en pleine terre à partir de ([^,]+),.*$/,m=>`Plantez en pleine terre à partir de ${m[1]}.`],
+ [/^Gèle à 0 °C : plantez-la en pleine terre une fois les gelées passées\.$/,()=>"Plantez en pleine terre une fois les gelées passées."],
  [/^.* : cette plante craint l'eau stagnante\..*$/,()=>"Craint l'eau stagnante : plantez en butte, ajoutez gravier et sable."],
  [/^Terre légère qui sèche vite.*$/,()=>"Arrosez souvent l'été et paillez le pied."],
  [/^Votre terre est calcaire : il lui faut une terre acide.*$/,()=>"Terre trop calcaire : seulement en bac de terre de bruyère."],
@@ -739,6 +741,11 @@ const COURT=[
  [/^Besoin de froid en hiver élevé.*$/,()=>"Il a besoin de froid l'hiver : à surveiller si les hivers s'adoucissent."],
 ];
 const court=t=>{for(const [re,f] of COURT){const m=t.match(re);if(m)return f(m);}return t;};
+// « Fonctionne très bien avec… » : voisins conseillés (liste ASSOC, sourcée), pour les cartes sans autre conseil.
+const voisinsDe=p=>{const k=assocDe(p); let ids=k?ASSOC[k].avec.map(a=>a[0]):[];
+  if(!ids.length) ids=Object.values(ASSOC).filter(a=>a.avec.some(x=>x[0]===p.id)).map(a=>a.ref);
+  return [...new Set(ids)].map(i=>byId(i)).filter(q=>q&&q.id!==p.id).slice(0,2).map(q=>q.nom.replace(/ \(.*\)$/,"").toLowerCase());};
+const conseilVoisins=p=>{const v=voisinsDe(p); return v.length?`Fonctionne très bien avec : ${v.join(", ")}.`:"";};
 function carte(p,v){
   const issue=v.R.find(r=>r[0]===v.lvl&&v.lvl!=="ok");
   const q=quandPlanter(p), sem=!q&&p.semis&&p.semis.length?moisRange(p.semis):"";
@@ -750,7 +757,7 @@ function carte(p,v){
     ${miniCal(p)}
     <span class="when">${q?`<span><i class="lg pl"></i>Planter <b>${q}</b></span>`:sem?`<span><i class="lg pl"></i>Semer <b>${sem}</b></span>`:""}${rec?`<span><i class="lg rc"></i>Récolte <b>${rec}</b></span>`:""}</span>
     ${p.gout&&p.gout!=="—"&&p.cat!=="ornement"?`<span class="taste">${p.gout}</span>`:""}
-    ${issue?`<span class="${v.lvl==="warn"?"tip-w":"tip-b"}" title="${issue[1].replace(/"/g,"&quot;")}">${court(issue[1])}</span>`:""}${v.conseil?`<span class="tip-i" title="${v.conseil[1].replace(/"/g,"&quot;")}">${court(v.conseil[1])}</span>`:""}</a>`;
+    ${issue?`<span class="${v.lvl==="warn"?"tip-w":"tip-b"}" title="${issue[1].replace(/"/g,"&quot;")}">${court(issue[1])}</span>`:""}${v.conseil?`<span class="tip-i" title="${v.conseil[1].replace(/"/g,"&quot;")}">${court(v.conseil[1])}</span>`:v.top&&(conseilVoisins(p)||v.R.find(r=>r[0]==="info"))?`<span class="tip-i">${conseilVoisins(p)||court(v.R.find(r=>r[0]==="info")[1])}</span>`:""}</a>`;
 }
 const FILTRE={cat:"tout",vue:null,rare:false,q:"",terre:false}; W.EXP=new Set();
 const CATORD=["fruitier","legume","aromatique","ornement"];
@@ -1416,4 +1423,4 @@ function metaFor(h){ let m; const T=" | Jardin Arena";
 // Pages sans commune (la liste des communes vient des données, côté construction)
 function pagesGenerales(){ return ["accueil","fruitiers","guides","a-propos","mentions-legales","confidentialite","a-cote",...Object.keys(ASSOC).map(k=>"a-cote-"+k),...P.map(p=>"plante-"+p.id),...ACTUS.map(a=>"actu-"+a.slug)]; }
 function pagesCommune(c){ const ids=["commune-"+c.slug]; if(extra(c)){ MOIS.forEach(x=>ids.push(`que-planter-en-${norm(x)}-${c.slug}`)); Object.keys(ESPECES).forEach(k=>ids.push(`quand-planter-${k}-${c.slug}`)); } return ids; }
-export { verdict, court, setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
+export { verdict, court, conseilVoisins, setCommune, setToulouseRef, vueCommune, extra, pagesGenerales, pagesCommune, quandSplit, villeMemo, retenirVille, ESPECES, pageFor, metaFor, url, idFromPath, fixLinks, byId, pagePlante, P, CATL, shortPort, MOIS, MOIS_COURANT, moisSlug, norm, W, $, TOULOUSE_REF, REF_Y, REF_M, REF_G };
