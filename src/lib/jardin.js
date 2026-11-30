@@ -721,7 +721,7 @@ const COURT=[
  [/^Le froid descend sous .*trop froid ici en pleine terre\. Possible en grand pot.*$/,()=>"Trop froid en pleine terre : en grand pot, rentré l'hiver."],
  [/^Le froid descend sous .*trop froid ici\.$/,()=>"Hivers trop froids ici."],
  [/^Ses fruits, mûrs en hiver, gèlent .*Protégez-le d'un voile.*$/,()=>"Fruits sensibles au gel : voile d'hivernage, ou culture en pot."],
- [/^Ses fruits, mûrs en hiver, gèlent .*un voile d'hivernage les protège\.$/,()=>"Fruits sensibles au gel : prévoyez un voile d'hivernage."],
+ [/^Ses fruits, mûrs en hiver, gèlent .*un voile d'hivernage les protège\.$/,()=>"Prévoyez un voile d'hivernage pour protéger les fruits."],
  [/^Floraison .*Risque de perdre la récolte\.$/,()=>"Gelées fréquentes en fleurs : récolte souvent perdue."],
  [/^Gel à −2 °C ou moins pendant la floraison .*$/,()=>"Gel possible en fleurs : choisissez un coin abrité, loin des creux."],
  [/^Craint la chaleur : .*Cultivez-la au printemps.*$/,()=>"Craint la chaleur : au printemps et à l'automne, ou à mi-ombre."],
@@ -731,11 +731,12 @@ const COURT=[
  [/^Terre légère qui sèche vite.*$/,()=>"Arrosez souvent l'été et paillez le pied."],
  [/^Votre terre est calcaire : il lui faut une terre acide.*$/,()=>"Terre trop calcaire : seulement en bac de terre de bruyère."],
  [/^Il lui faut une terre acide .*$/,()=>"Terre acide indispensable : vérifiez la vôtre, ou bac de terre de bruyère."],
- [/^(Terre calcaire : risque de feuilles|Craint les terres calcaires).*$/,()=>"Craint le calcaire : préférez une terre neutre ou acide."],
+ [/^Terre calcaire : risque de feuilles.*$/,()=>"Craint le calcaire : préférez une terre neutre ou acide."],
+ [/^Craint les terres calcaires.*$/,()=>"Plantez en terre neutre ou acide, pas calcaire."],
  [/^Classé espèce exotique envahissante.*$/,()=>"Espèce envahissante : préférez par exemple la lavande."],
  [/^A besoin d'un pollinisateur.*$/,()=>"Plantez un pollinisateur à proximité."],
- [/^Sol argileux : plantez à au moins ([\d,]+) m de la maison.*$/,m=>`Sol argileux : à au moins ${m[1]} m de la maison.`],
- [/^Besoin de froid en hiver élevé.*$/,()=>"Besoin de froid en hiver : à surveiller si les hivers s'adoucissent."],
+ [/^Sol argileux : plantez à au moins ([\d,]+) m de la maison.*$/,m=>`Plantez à au moins ${m[1]} m de la maison (sol argileux).`],
+ [/^Besoin de froid en hiver élevé.*$/,()=>"Il a besoin de froid l'hiver : à surveiller si les hivers s'adoucissent."],
 ];
 const court=t=>{for(const [re,f] of COURT){const m=t.match(re);if(m)return f(m);}return t;};
 function carte(p,v){
